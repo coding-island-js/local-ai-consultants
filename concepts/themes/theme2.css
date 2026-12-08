@@ -1,0 +1,40 @@
+/* THEME 2 — Warm Editorial (Amber Ivory)
+   Magazine-page feel: DM Serif Display headline, warm cream paper,
+   a thin double rule instead of a header band, amber-brown accent. */
+
+@font-face{font-family:"DM Serif Display";src:url(/fonts/dm-serif-display-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(/fonts/inter-latin.woff2) format("woff2");font-weight:100 900;font-display:swap}
+
+:root{--bg:#FAF3E6;--ink:#2B2420;--mut:#6E5F50;--acc:#9C6B1F;--rule:#E8DCC3}
+
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif}
+
+header{background:transparent;color:var(--ink);margin:0;padding:22px 0 14px;border-top:1px solid var(--acc);border-bottom:1px solid var(--acc);border-radius:0}
+header h1{font:400 32px/1.1 "DM Serif Display",Georgia,serif;color:var(--ink);text-transform:none;letter-spacing:0;font-style:italic;margin-top:10px}
+header .meta,header .lede{color:var(--mut)}
+header .crumb a{color:var(--acc)}
+@media(min-width:640px){header{padding:30px 0 18px}header h1{font-size:42px}}
+
+.chip{background:#fff;border-color:var(--rule);color:var(--ink)}
+.chip.on{background:var(--acc);border-color:var(--acc);color:#fff}
+
+details{background:#FFFDF8;border:1px solid var(--rule);border-radius:4px;box-shadow:none}
+details[open]{border-color:var(--acc)}
+
+.lg{background:#fff;border-color:var(--rule)}
+.lg-t{background:var(--acc);color:#fff;font:400 20px "DM Serif Display",Georgia,serif}
+
+.nl .b,.b{color:var(--ink)}
+.mid .d,.d{color:var(--mut)}
+
+.pill{background:#F1E4C8;color:var(--ink)}
+.pill-p{background:#E9DFC9;color:#6E4A12}
+.pill-price{background:var(--ink);color:#fff}
+.np{color:var(--acc)}
+.np-ask{color:var(--mut)}
+.town{color:var(--acc)}
+
+.visit{background:var(--ink);color:#F1E4C8;border-radius:2px}
+
+.guide-link a{background:#fff;border-color:var(--rule);color:var(--ink)}
+footer b,footer a{color:var(--ink)}

@@ -1,0 +1,130 @@
+# Local AI Consultants
+
+> A free list of local AI consultants, city by city. Every listing is checked against the consultant's own website. Nobody pays to be listed. Run by Raj Lakhani (raj@withmagic.ai).
+
+## Los Angeles (8 consultants, updated 2026-12-07)
+Page: https://aiconsultants.withmagic.ai/los-angeles/
+- AI Edge Consulting (Michelle Runge), El Segundo: AI training and automation. Serves: small business, nonprofits. https://aiedgeconsult.com
+- Blumberg & Lane (Joseph Lane), Los Angeles: AI systems, websites and marketing. Serves: healthcare, solar. https://blumberglane.com
+- Breakwater Digital (Jon), Redondo Beach: AI automation and showing up in AI answers. https://breakwaterdigital.co
+- Bushe (Patrick Bushe), Los Angeles: Automations for leads, inboxes and documents. https://bushe.co
+- Heed AI Solutions (Michael Bowers), Woodland Hills: AI consulting for 25 to 250 person firms. Serves: healthcare, food distribution, construction. https://heedaisolutions.com
+- Pasadena AI Lady, Pasadena: AI workflows for small businesses. Serves: small business. https://pasadenaailady.com
+- Roving Leads (Dave), Redondo Beach: AI setup and training for small shops. Serves: real estate, fitness, home services. https://rovingleads.com
+- Strategence AI (Derek Weaver), Los Angeles: AI strategy and automation. Serves: small business. https://www.strategenceai.com
+
+## Orange County (12 consultants, updated 2026-12-07)
+Page: https://aiconsultants.withmagic.ai/orange-county/
+- Apexia Global (Phillip Hollowell), Irvine: AI agents and automation for sales, marketing and operations. Serves: small business. https://apexiaglobal.com
+- Ashar Advisory (Henry Ashar), Irvine: AI for email, follow-ups and proposals. Serves: small business. https://asharadvisory.com
+- Built to Spec AI (Sebastian Alidad), Irvine: Custom AI software and automation builds. Serves: real estate, home services, health & wellness. https://builttospec.ai
+- CognitoStream.AI, Santa Ana: AI, IT and automation consulting. Serves: healthcare, finance, retail. https://cognitostream.ai
+- DC AI Solutions (Darrel Chavez), Brea: AI receptionists, chatbots and automation. Serves: dental, law firms, home services. https://darrelchavezai.com
+- Dorian Media Group, Newport Beach: AI consulting and custom builds. Serves: dental, healthcare, law firms. https://dorianmediagroup.com
+- EZ Tek Solutions, Irvine: AI consulting for regulated businesses. Serves: law firms, accounting, nonprofits. https://ezteksolutions.com
+- OCImagine, Irvine: AI automation, chatbots and custom software. Serves: healthcare, law firms, real estate. https://ocimagine.com
+- Preferred AI Partners (Sebastian Alidad), Irvine: Finds where AI fits, builds it and trains your team. https://preferredaipartners.com
+- SafeLab AI Engineering (Dailin Hu), Irvine: AI audits, training and custom builds. Serves: healthcare, real estate, insurance. https://safelab.dev
+- Stack Consulting AI (Chad McCluskey), San Clemente: AI phone agents, chatbots and CRM setup. Serves: restaurants, retail, small business. https://stackconsultingai.com
+- Swavve (Tristan Palmer), Orange County: Links your website, booking and CRM. Serves: small business. https://swavve.com
+
+## San Diego (10 consultants, updated 2026-12-07)
+Page: https://aiconsultants.withmagic.ai/san-diego/
+- AI Upside Group (Kenneth Tolcou), San Diego: AI audits, automation and training. Serves: small business. https://aiupsidegroup.com
+- Applied Intelligence (Colby Whitted), San Diego: AI strategy sessions and automation builds. https://appliedintelligencesystems.com
+- Brock Endeavors (Cameron Brock), San Diego: Uses AI to fix real business problems. Serves: law firms, restaurants, construction. https://brockendeavors.com
+- Carlsbad AI (Larkin Kenney), Carlsbad: Automation to cut admin time. Serves: small business. https://carlsbadwebai.com
+- IndustrialAX, San Diego: Custom AI agents and process automation. Serves: healthcare, law firms, real estate. https://industrialax.com
+- Prometheus AI (Eddie Revollo), San Diego: Operations reviews and AI automation. https://promx.ai
+- San Diego AI (James Schlauch), San Diego: AI consulting and setup, problem first. https://san-diego-ai.com
+- San Diego AI Consultant (Sean Goss), San Diego: Checks whether AI is worth it for you. Serves: small business. https://sandiegoaiconsultant.com
+- San Diego AI Help, San Diego: AI that answers leads and books appointments. Serves: healthcare, real estate, home services. https://sandiegoai.help
+- Zonca AI Consulting (Andrea Zonca), San Diego: AI automation setup for small businesses. Serves: small business. https://zonca.dev
+
+## San Francisco Bay Area (8 consultants, updated 2026-12-07)
+Page: https://aiconsultants.withmagic.ai/san-francisco/
+- BG2.AI (Anjana Manian and Padmapriya Parthasarathy), Milpitas: AI workflow automation for businesses. Serves: professional services. https://bg2.ai
+- CoCo Noir Labs (Alicia Kidd), Oakland: AI strategy and automation for small organizations. Serves: hospitality, retail. https://coconoirlabs.com
+- Dyalog AI (Alberto Silva), Berkeley: AI front desk that answers calls 24/7. Serves: construction, home services. https://godyalog.com
+- Fabrica Collective (Mark Fallows), San Rafael: AI strategy, setup and executive coaching. https://fabricacollective.com
+- Justin GPT (Justin Parnell), Bay Area: AI agents built into sales teams. https://justingpt.ai
+- Kestrel (Tim), San Jose: Custom AI agents for small businesses. Serves: small business. https://heykestrel.com
+- Marin AI Implementation & Training (Kelan Bomar), Fairfax: Builds AI automations with you, then trains your team. Serves: small business. https://marinaiconsulting.com
+- NimbleOps (Michael Broome), Clayton: AI for scheduling, invoicing and client messages. Serves: construction, real estate, home services. https://nimbleops.ai
+
+## New York (8 consultants, updated 2026-12-07)
+Page: https://aiconsultants.withmagic.ai/new-york/
+- AI Consulting NYC (Mo Iqbal), Brooklyn: AI systems that take work off your staff. Serves: healthcare, law firms, real estate. https://aiconsulting.nyc
+- AIthical.Pro (Jay Batra), Weehawken: Part-time Chief AI Officer who builds AI systems. Serves: law firms, real estate, home services. https://aithical.pro
+- Byteflows Consultancy, Manhattan: AI agents for business workflows. https://byteflows.com
+- Logic AI Studio, Long Island: Custom AI built for each business. Serves: healthcare, law firms, real estate. https://logicaistudio.com
+- Simple4u (Slava), Brooklyn: Builds working AI agents for businesses. Serves: e-commerce, hospitality. https://simple4u.io
+- SP AI Consultancy (Sara Carneiro Parrode), Rye: AI coaching for leaders and teams. Serves: nonprofits, small business, education. https://inmotion-coaching.com
+- The AI Guy From LI (Matt Malley), Wantagh: Showing up in AI answers, plus automatic follow-up. Serves: home services. https://theaiguyfromli.com
+- TZDesignstudio (Patrick Trzcienski), Levittown: Custom AI dashboards with no monthly software fees. Serves: healthcare, construction. https://tzdesignstudio.com
+
+## Chicago (9 consultants, updated 2026-12-07)
+Page: https://aiconsultants.withmagic.ai/chicago/
+- AlphaFlow Consulting (Neeraj Chemburkar), Chicago: Builds custom AI agents and workflow automation. Serves: law firms, real estate, accounting. https://goalphaflow.com
+- Chicago AI, Chicago: Low-cost AI chatbots and automation. Serves: e-commerce. https://chicagoai.io
+- Dooder Digital (Peter Schliesmann), Park Ridge: AI advice, data setup and automation. Serves: healthcare, law firms, finance. https://dooderdigital.com
+- Expert Management Group, Schaumburg: AI agents, chatbots and dashboards. Serves: healthcare, accounting, retail. https://expertmanagementai.net
+- Explained Consulting (Naveen Aggarwal), Naperville: AI receptionists, custom chatbots and automation. Serves: home services, professional services. https://explained.consulting
+- Keystone AI (David Lai), Chicago: AI helpers that keep an eye on your data. Serves: construction, manufacturing. https://keystoneai.io
+- Nextera Consulting (Noah Dolinko), Chicago: AI workflow automation. https://nexteraconsult.com
+- ProdigyTeks (Paco Lebron), Chicago: AI consulting plus IT support. Serves: law firms, real estate, construction. https://prodigyteks.com
+- Syntora (Parker Gawne), Chicago: Custom AI agents and automation. Serves: healthcare, law firms, accounting. https://syntora.io
+
+## Dallas-Fort Worth (12 consultants, updated 2026-12-07)
+Page: https://aiconsultants.withmagic.ai/dallas/
+- AI Abundance (Ken Hamilton), Grapevine: AI phone agents and custom software. Serves: small business. https://ai-abundance.com
+- CelesteTek (Victor Reyes), Dallas: Automation with Microsoft AI tools. Serves: small business. https://www.celestetek.com/services/ai-automation
+- Clarion Solutions (Stan W.), McKinney: Builds AI lead follow-up and custom CRMs. Serves: small business. https://www.clarionsol.com/ai-services
+- Cloud 33and3 (Russell Ware), Prosper: Builds AI follow-up, booking and reminder systems. Serves: real estate, home services, construction. https://cloud33and3.com
+- Cowtown US AI Foundry (Avik), Fort Worth: Builds custom AI tools for local businesses. Serves: real estate, manufacturing, logistics. https://www.cowtown.us
+- Create A Legacy (Shawn Mahdavi), Plano: Builds CRM, AI agents and marketing automation. Serves: healthcare, real estate, home services. https://www.createalegacy.co
+- Dallas AI Company (Jason Baird), DFW: Builds practical AI systems for local businesses. Serves: restaurants, small business. https://dallasaicompany.com
+- DFW AI (Brad Williams), DFW: Builds AI systems for business owners. Serves: law firms, home services, manufacturing. https://dfwai.com
+- GXB (Christian Genco and Ricky Bureau), Dallas: Custom AI systems, paid on results. https://gxb.vc
+- HiVergent AI (Nathan Brown), Fairview: AI phone, CRM and follow-up setup. Serves: small business. https://hivergentai.com
+- Jade Levitt Consulting (Jade Levitt), Dallas: AI automation strategy for founder-led businesses. Serves: healthcare, small business. https://jadelevittconsulting.com/dallas-ai-consultant-for-founder-led-businesses
+- Revenue With AI (Jason Wall), Dallas: Automated follow-ups so fewer sales slip. Serves: dental, healthcare, real estate. https://revenuewithai.com
+
+## Austin (9 consultants, updated 2026-12-07)
+Page: https://aiconsultants.withmagic.ai/austin/
+- AI Innovation Partners (Michael Paule), Austin: AI receptionist first, then the rest. Serves: home services. https://aiinnovationpartners.com
+- Austin AI Guy, Austin: Audits, builds and runs AI for your business. Serves: healthcare, law firms, accounting. https://austinaiguy.com
+- Austin Automation (Isaac), Austin: Automations so leads and updates stop slipping. Serves: small business. https://austinautomation.ai
+- CF Solutions (Christina Friloux), Austin: AI for scheduling, invoices and follow-ups. Serves: small business. https://c-f-solutions.com
+- Horizon (Garrett Garcia), Austin: Automation small businesses run every day. Serves: law firms, restaurants, construction. https://horizonworks.ai
+- M41 Strategies (Mike Michaels), Austin: Finds where AI really saves time or money. Serves: law firms. https://m41strategies.com
+- Summit Oak AI (Micah Burgess), Austin: Websites plus the automation behind them. Serves: healthcare, real estate, home services. https://summitoakai.com
+- tekRESCUE AI (Randy Bryan), San Marcos: Shows where AI helps and where it is risky. Serves: real estate, home services, construction. https://tekrescue.ai
+- Use AI ATX, Austin: Custom AI for repetitive tasks. https://useaiatx.com
+
+## Miami (12 consultants, updated 2026-12-07)
+Page: https://aiconsultants.withmagic.ai/miami/
+- 1mpact Technology Consulting (Rose Fasanelli and Vanessa Ballarte), Davie: AI strategy and automation. Serves: real estate, home services, construction. https://1mpact-tc.com
+- AI-Powered Consulting (Matt Almassian), Palm Beach Gardens: Changes how you work so AI helps. Serves: finance, professional services. https://aipoweredconsulting.ai
+- Align & Innovate (Chris Baker), Fort Lauderdale: Part-time AI strategy for founders and nonprofits. Serves: nonprofits. https://aligninnovate.com
+- Authority AI (Juan Ortega and Allen Levin), Fort Lauderdale: AI automation and marketing. Serves: healthcare, law firms, construction. https://authorityai.ai
+- Digismart, Miami: Automates calls, texts and review replies. Serves: nonprofits, small business. https://digismart.io
+- Eloré Consulting (Salo Sterental), Miami: Builds and trains AI for businesses. Serves: e-commerce, manufacturing, marketing. https://eloreconsulting.com
+- Geek @ Your Spot, Delray Beach: AI built into the tools you already use. Serves: accounting, small business, marketing. https://geekatyourspot.com
+- Mi Assist AI (Fahim B. Shad), Miami: AI assistants for daily tasks. Serves: healthcare, real estate, home services. https://miassist.ai
+- Miami Cyber (Matt), Miami: AI consulting and cybersecurity. Serves: small business. https://miamicyber.tech
+- Pisano Designer (Radu Pisano), Delray Beach: Sets up AI and automation for you. Serves: small business. https://pisanodesigner.com
+- RAM AI (Ramon Navarro), Cutler Bay: AI phone receptionist for your calls. Serves: law firms, home services. https://ramaiautomations.com
+- Skip Busywork (Joey Montejo), Miami: AI setup and coaching for owners. Serves: law firms, accounting, small business. https://skipbusywork.com
+
+## Philadelphia (9 consultants, updated 2026-12-07)
+Page: https://aiconsultants.withmagic.ai/philadelphia/
+- BerwynAI (Douglas Calobrisi and Alyssa Mazziotta), Berwyn: Sets up AI tools, automations and agents. Serves: healthcare, law firms, home services. https://berwynai.com
+- Chestnut Automation (Michael), West Chester: AI and workflow automation for service firms. Serves: small business. https://chestnutautomation.com
+- Evolve Local AI (Colin Schleeper), Ambler: Installs and looks after AI assistants for owners. Serves: small business. https://evolvelocalai.com
+- Franklin AI Consulting, Philadelphia: AI strategy and setup. https://franklinaiconsulting.com
+- Justin Mabee (Justin Mabee), Philadelphia: AI help, training and workflow building. Serves: small business, enterprise, therapists and counseling, nonprofits and advocacy, healthcare, professional services, solo entrepreneurs, creative studios, higher education. https://justinmabee.com
+- MainLaine Labs (Michele), Wayne: Workflow integration, AI-powered applications and strategy. Serves: small business. https://mainlainelabs.com
+- NineTwoOne Solutions (Mehul Patel), Warrington: CRM and AI automation. Serves: small business. https://ninetwoonesolutions.com
+- spktr (Alex Smith), Phoenixville: Finds the slow work and builds AI tools for it. Serves: small business. https://spktr.ai
+- ZippQuick (Noah Zippittelli), Exton: Automates lead capture, scheduling and reports. Serves: home services. https://zippquick.ai

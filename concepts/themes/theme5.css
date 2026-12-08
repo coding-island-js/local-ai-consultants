@@ -1,0 +1,46 @@
+/* THEME 5 — Risograph Two-Ink
+   Forest + gold duotone "print misprint" headline (text-shadow
+   registration offset), faint dot-grain paper, flat ink color blocks
+   instead of shadows. Unconventional but still calm and readable. */
+
+@font-face{font-family:Fraunces;src:url(/fonts/fraunces-latin-900-normal.woff2) format("woff2");font-weight:900;font-display:swap}
+@font-face{font-family:Inter;src:url(/fonts/inter-latin.woff2) format("woff2");font-weight:100 900;font-display:swap}
+
+:root{--bg:#F5F0E3;--ink:#1F3D2B;--mut:#5E6B5F;--acc:#B4860B;--rule:#E3DAC0}
+
+body{
+  background-color:var(--bg);
+  background-image:radial-gradient(rgba(31,61,43,.07) 1px,transparent 1.4px);
+  background-size:9px 9px;
+  color:var(--ink);font-family:Inter,system-ui,sans-serif
+}
+
+header{background:transparent;color:var(--ink);margin:0;padding:22px 0 16px;border-radius:0}
+header h1{font:900 30px/1.08 Fraunces,Georgia,serif;color:var(--ink);text-shadow:3px 3px 0 rgba(180,134,11,.55);text-transform:none;letter-spacing:-.01em}
+header .meta,header .lede{color:var(--mut)}
+header .crumb a{color:var(--acc)}
+@media(min-width:640px){header{padding:30px 0 20px}header h1{font-size:40px;text-shadow:4px 4px 0 rgba(180,134,11,.55)}}
+
+.chip{background:#fff;border:2px solid var(--ink);color:var(--ink);border-radius:3px}
+.chip.on{background:var(--ink);border-color:var(--ink);color:var(--acc)}
+
+details{background:#FFFCF4;border:2px solid var(--ink);border-radius:0;box-shadow:none}
+details[open]{border-color:var(--acc)}
+
+.lg{background:#fff;border:2px solid var(--ink);border-radius:0}
+.lg-t{background:var(--ink);color:var(--acc);font:900 16px Fraunces,Georgia,serif;border-radius:0}
+
+.nl .b,.b{color:var(--ink)}
+.mid .d,.d{color:var(--mut)}
+
+.pill{background:var(--ink);color:var(--acc);border-radius:0}
+.pill-p{background:var(--acc);color:var(--ink);border-radius:0}
+.pill-price{background:var(--ink);color:var(--acc);border-radius:0}
+.np{color:var(--acc);font-weight:800}
+.np-ask{color:var(--mut)}
+.town{color:var(--acc)}
+
+.visit{background:var(--ink);color:var(--acc);border-radius:0;font-weight:800}
+
+.guide-link a{background:#fff;border:2px solid var(--ink);color:var(--ink)}
+footer b,footer a{color:var(--ink)}

@@ -1,0 +1,46 @@
+/* THEME 6 — Museum Placard
+   Flat bordered cards like wall labels, hairline frame around the
+   header, small tracked specimen numbers. No shadows, no fills. */
+
+@font-face{font-family:Fraunces;src:url(/fonts/fraunces-latin-900-normal.woff2) format("woff2");font-weight:900;font-display:swap}
+@font-face{font-family:Archivo;src:url(/fonts/archivo-latin.woff2) format("woff2-variations");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:Inter;src:url(/fonts/inter-latin.woff2) format("woff2");font-weight:100 900;font-display:swap}
+
+:root{--bg:#F7F4EC;--ink:#1C1F1A;--mut:#6B6A5E;--acc:#B08900;--rule:#CFC9B5}
+
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif}
+
+header{background:transparent;color:var(--ink);margin:0;padding:8px 0 6px;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);border-radius:0}
+header h1{font:900 22px/1.05 Fraunces,Georgia,serif;color:var(--ink);text-transform:uppercase;letter-spacing:.04em;margin:3px 0 1px}
+header .meta{color:var(--mut);font-family:Archivo,system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;font-size:11px;margin:0}
+header .lede{color:var(--mut)}
+header .crumb a{color:var(--acc);font-family:Archivo,system-ui,sans-serif;letter-spacing:.06em}
+@media(min-width:640px){header{padding:26px 0 22px}header h1{font-size:34px}}
+
+.list{counter-reset:spec}
+.list>li{counter-increment:spec}
+.list>li::before{content:"No. " counter(spec,decimal-leading-zero);display:block;font:700 8px/1 Archivo,system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin:4px 0 0}
+
+.chip{background:transparent;border:1px solid var(--ink);color:var(--ink);border-radius:0;font-family:Archivo,system-ui,sans-serif}
+.chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+
+details{background:transparent;border:1px solid var(--ink);border-radius:0;box-shadow:none}
+details[open]{border-color:var(--acc)}
+
+.lg{background:#fff;border:1px solid var(--ink);border-radius:0}
+.lg-t{background:#fff;color:var(--ink);font:900 16px Fraunces,Georgia,serif;border:1px solid var(--ink);border-radius:0}
+
+.nl .b,.b{color:var(--ink)}
+.mid .d,.d{color:var(--mut)}
+
+.pill{background:transparent;border:1px solid var(--ink);color:var(--ink);border-radius:0;font-family:Archivo,system-ui,sans-serif}
+.pill-p{background:transparent;border:1px solid var(--acc);color:var(--acc);border-radius:0}
+.pill-price{background:var(--ink);color:#fff;border-radius:0}
+.np{color:var(--acc);font-family:Archivo,system-ui,sans-serif}
+.np-ask{color:var(--mut)}
+.town{color:var(--acc);font-family:Archivo,system-ui,sans-serif}
+
+.visit{background:var(--ink);color:#fff;border-radius:0;font-family:Archivo,system-ui,sans-serif;letter-spacing:.04em}
+
+.guide-link a{background:transparent;border:1px solid var(--ink);color:var(--ink)}
+footer b,footer a{color:var(--ink)}

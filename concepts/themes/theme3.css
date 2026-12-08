@@ -1,0 +1,42 @@
+/* THEME 3 — Sage & Brass Swiss Grid
+   Cool pale sage paper, wide tracked grotesque headline (Archivo
+   stretched), brass accent, crisp grid rules. Light, airy header. */
+
+@font-face{font-family:Archivo;src:url(/fonts/archivo-latin.woff2) format("woff2-variations");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:Inter;src:url(/fonts/inter-latin.woff2) format("woff2");font-weight:100 900;font-display:swap}
+
+:root{--bg:#F2F6EF;--ink:#20302A;--mut:#5C6B61;--acc:#8A6A2E;--rule:#D7E3D4}
+
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif}
+
+header{background:#E8EFE4;color:var(--ink);margin:0 -16px;padding:18px 16px 14px;border-radius:0;border-bottom:3px solid var(--ink)}
+header h1{font:800 26px/1.15 Archivo,system-ui,sans-serif;font-stretch:120%;color:var(--ink);text-transform:uppercase;letter-spacing:.03em}
+header .meta,header .lede{color:var(--mut)}
+header .crumb a{color:var(--acc)}
+@media(min-width:640px){header{margin:0 -16px;padding:26px 16px 18px}header h1{font-size:34px}}
+
+.sec{font-family:Archivo,system-ui,sans-serif;letter-spacing:.18em}
+
+.chip{background:#fff;border-color:var(--rule);color:var(--ink);font-family:Archivo,system-ui,sans-serif;border-radius:4px}
+.chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+
+details{background:#fff;border:1px solid var(--rule);border-radius:2px;box-shadow:none}
+details[open]{border-color:var(--acc)}
+
+.lg{background:#fff;border-color:var(--rule);border-radius:4px}
+.lg-t{background:var(--ink);color:#fff;font:800 16px Archivo,system-ui,sans-serif;border-radius:4px}
+
+.nl .b,.b{color:var(--ink);font-family:Archivo,system-ui,sans-serif;font-weight:800;letter-spacing:-.01em}
+.mid .d,.d{color:var(--mut)}
+
+.pill{background:#E3EBDE;color:var(--ink);border-radius:3px}
+.pill-p{background:#DCE8D6;color:#20302A;border-radius:3px}
+.pill-price{background:var(--acc);color:#fff;border-radius:3px}
+.np{color:var(--acc);font-weight:800}
+.np-ask{color:var(--mut)}
+.town{color:var(--acc)}
+
+.visit{background:var(--ink);color:#fff;border-radius:2px;font-family:Archivo,system-ui,sans-serif}
+
+.guide-link a{background:#fff;border-color:var(--rule);color:var(--ink)}
+footer b,footer a{color:var(--ink)}

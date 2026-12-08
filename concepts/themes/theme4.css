@@ -1,0 +1,40 @@
+/* THEME 4 — Clay Quiet Minimal
+   Ultra-restrained: no header band, no card borders, dividers only.
+   Generous whitespace, soft clay-brown accent, Fraunces for the name. */
+
+@font-face{font-family:Fraunces;src:url(/fonts/fraunces-latin-900-normal.woff2) format("woff2");font-weight:900;font-display:swap}
+@font-face{font-family:Inter;src:url(/fonts/inter-latin.woff2) format("woff2");font-weight:100 900;font-display:swap}
+
+:root{--bg:#FBF8F5;--ink:#262220;--mut:#7A7067;--acc:#A8703F;--rule:#E9E1D8}
+
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif}
+
+header{background:transparent;color:var(--ink);margin:0;padding:22px 0 10px;border-radius:0}
+header h1{font:900 28px/1.1 Fraunces,Georgia,serif;color:var(--ink);text-transform:none;letter-spacing:-.01em}
+header .meta,header .lede{color:var(--mut)}
+header .crumb a{color:var(--acc)}
+@media(min-width:640px){header{padding:30px 0 12px}header h1{font-size:38px}}
+
+.chip{background:transparent;border-color:var(--rule);color:var(--ink)}
+.chip.on{background:var(--acc);border-color:var(--acc);color:#fff}
+
+details{background:transparent;border:0;border-bottom:1px solid var(--rule);border-radius:0;box-shadow:none}
+details[open]{border-color:var(--rule)}
+
+.lg{background:#fff;border-color:var(--rule)}
+.lg-t{background:#F1E9E0;color:var(--acc);font:900 16px Fraunces,Georgia,serif}
+
+.nl .b,.b{color:var(--ink)}
+.mid .d,.d{color:var(--mut)}
+
+.pill{background:#F1E9E0;color:var(--ink)}
+.pill-p{background:#EFE6DA;color:#6B4423}
+.pill-price{background:transparent;color:var(--acc);border:1px solid var(--acc)}
+.np{color:var(--acc)}
+.np-ask{color:var(--mut)}
+.town{color:var(--acc)}
+
+.visit{background:transparent;color:var(--acc);border:1px solid var(--acc);border-radius:999px;font-weight:700}
+
+.guide-link a{background:transparent;border-color:var(--rule);color:var(--ink)}
+footer b,footer a{color:var(--ink)}

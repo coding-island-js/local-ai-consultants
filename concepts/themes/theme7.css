@@ -1,0 +1,41 @@
+/* THEME 7 — Transit Map
+   Each listing reads like a stop on a route line: a solid forest
+   line down the left edge of every card, round "station" logo
+   markers, bold condensed-ish names. Clean white ground, no shadows. */
+
+@font-face{font-family:Archivo;src:url(/fonts/archivo-latin.woff2) format("woff2-variations");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:Inter;src:url(/fonts/inter-latin.woff2) format("woff2");font-weight:100 900;font-display:swap}
+
+:root{--bg:#FAFAF6;--ink:#141E18;--mut:#5B6660;--acc:#1F6E4A;--rule:#D8DED7;--gold:#B4860B}
+
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif}
+
+header{background:transparent;color:var(--ink);margin:0;padding:20px 0 14px;border-radius:0;border-bottom:4px solid var(--acc)}
+header h1{font:800 27px/1.1 Archivo,system-ui,sans-serif;font-stretch:85%;color:var(--ink);text-transform:uppercase;letter-spacing:.01em}
+header .meta,header .lede{color:var(--mut)}
+header .crumb a{color:var(--acc)}
+@media(min-width:640px){header{padding:28px 0 18px}header h1{font-size:36px}}
+
+.chip{background:#fff;border-color:var(--rule);color:var(--ink);border-radius:999px;font-family:Archivo,system-ui,sans-serif}
+.chip.on{background:var(--acc);border-color:var(--acc);color:#fff}
+
+details{background:#fff;border:1px solid var(--rule);border-left:4px solid var(--acc);border-radius:3px;box-shadow:none}
+details[open]{border-color:var(--gold);border-left-color:var(--acc)}
+
+.lg{background:#fff;border:2px solid var(--acc);border-radius:50%}
+.lg-t{background:var(--acc);color:#fff;font:800 15px Archivo,system-ui,sans-serif;border-radius:50%}
+
+.nl .b,.b{color:var(--ink);font-family:Archivo,system-ui,sans-serif;font-weight:800}
+.mid .d,.d{color:var(--mut)}
+
+.pill{background:#E7F1EB;color:var(--acc);border-radius:999px;font-family:Archivo,system-ui,sans-serif}
+.pill-p{background:var(--acc);color:#fff;border-radius:999px}
+.pill-price{background:var(--gold);color:#1C1500;border-radius:999px}
+.np{color:var(--acc);font-weight:800}
+.np-ask{color:var(--mut)}
+.town{color:var(--acc)}
+
+.visit{background:#fff;color:var(--acc);border:2px solid var(--acc);border-radius:999px;font-family:Archivo,system-ui,sans-serif;font-weight:800}
+
+.guide-link a{background:#fff;border-color:var(--rule);color:var(--ink)}
+footer b,footer a{color:var(--ink)}

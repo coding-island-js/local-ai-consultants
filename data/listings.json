@@ -1,0 +1,2735 @@
+{
+ "cities": [
+  {
+   "slug": "los-angeles",
+   "name": "Los Angeles",
+   "areas": [
+    "Los Angeles"
+   ],
+   "checked": "2026-12-07",
+   "listings": [
+    {
+     "area": "Los Angeles",
+     "business": "AI Edge Consulting",
+     "person": "Michelle Runge",
+     "what": "AI training and automation",
+     "serves": [
+      "Small business",
+      "Nonprofits"
+     ],
+     "city": "El Segundo",
+     "url": "https://aiedgeconsult.com",
+     "verified": false,
+     "proof": [
+      "Green Bee Life: radio show research cut to 30 minutes"
+     ],
+     "price": "",
+     "tasks": [
+      "training",
+      "strategy",
+      "custom"
+     ],
+     "sources": [
+      "https://aiedgeconsult.com",
+      "https://aiedgeconsult.com/about"
+     ],
+     "logo": "ai-edge-consulting.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "proof_src": "https://aiedgeconsult.com/about"
+    },
+    {
+     "area": "Los Angeles",
+     "business": "Breakwater Digital",
+     "person": "Jon",
+     "what": "AI automation and showing up in AI answers",
+     "serves": [],
+     "city": "Redondo Beach",
+     "url": "https://breakwaterdigital.co",
+     "verified": false,
+     "proof": [],
+     "price": "$500 audit",
+     "tasks": [
+      "leads",
+      "strategy",
+      "custom",
+      "docs"
+     ],
+     "sources": [
+      "https://breakwaterdigital.co",
+      "https://breakwaterdigital.co/services"
+     ],
+     "logo": "breakwater-digital.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "Los Angeles",
+     "business": "Roving Leads",
+     "person": "Dave",
+     "what": "AI setup and training for small shops",
+     "serves": [
+      "Real estate",
+      "Fitness",
+      "Home services"
+     ],
+     "city": "Redondo Beach",
+     "url": "https://rovingleads.com",
+     "verified": false,
+     "proof": [],
+     "price": "From $99",
+     "tasks": [
+      "training",
+      "strategy",
+      "custom"
+     ],
+     "sources": [
+      "https://rovingleads.com",
+      "https://rovingleads.com/case-studies/",
+      "https://rovingleads.com/services/"
+     ],
+     "logo": "roving-leads.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "Los Angeles",
+     "business": "Blumberg & Lane",
+     "person": "Joseph Lane",
+     "what": "AI systems, websites and marketing",
+     "serves": [
+      "Healthcare",
+      "Solar"
+     ],
+     "city": "Los Angeles",
+     "url": "https://blumberglane.com",
+     "verified": false,
+     "proof": [
+      "Built Evenstar Care, software for care providers"
+     ],
+     "price": "",
+     "tasks": [
+      "strategy",
+      "custom",
+      "leads",
+      "chatbots"
+     ],
+     "sources": [
+      "https://blumberglane.com",
+      "https://blumberglane.com/services/ai-consulting"
+     ],
+     "logo": "blumberg-lane.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "proof_src": "https://blumberglane.com/services/ai-consulting"
+    },
+    {
+     "area": "Los Angeles",
+     "business": "Bushe",
+     "person": "Patrick Bushe",
+     "what": "Automations for leads, inboxes and documents",
+     "serves": [],
+     "city": "Los Angeles",
+     "url": "https://bushe.co",
+     "verified": false,
+     "proof": [
+      "Clients include Adobe and Lyft"
+     ],
+     "price": "",
+     "tasks": [
+      "chatbots",
+      "leads",
+      "custom",
+      "strategy"
+     ],
+     "sources": [
+      "https://bushe.co",
+      "https://bushe.co/portfolio/"
+     ],
+     "logo": "bushe.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "proof_src": "https://bushe.co/portfolio/"
+    },
+    {
+     "area": "Los Angeles",
+     "business": "Heed AI Solutions",
+     "person": "Michael Bowers",
+     "what": "AI consulting for 25 to 250 person firms",
+     "serves": [
+      "Healthcare",
+      "Food distribution",
+      "Construction"
+     ],
+     "city": "Woodland Hills",
+     "url": "https://heedaisolutions.com",
+     "verified": false,
+     "proof": [
+      "Food importer: 62.5 hours a week saved"
+     ],
+     "price": "From $399",
+     "tasks": [
+      "training",
+      "strategy",
+      "custom",
+      "chatbots",
+      "leads",
+      "docs"
+     ],
+     "sources": [
+      "https://heedaisolutions.com",
+      "https://heedaisolutions.com/examples.html",
+      "https://heedaisolutions.com/offers.html"
+     ],
+     "logo": "heed-ai-solutions.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "proof_src": "https://heedaisolutions.com/examples.html"
+    },
+    {
+     "area": "Los Angeles",
+     "business": "Pasadena AI Lady",
+     "person": "",
+     "what": "AI workflows for small businesses",
+     "serves": [
+      "Small business"
+     ],
+     "city": "Pasadena",
+     "url": "https://pasadenaailady.com",
+     "verified": false,
+     "proof": [],
+     "price": "",
+     "tasks": [
+      "strategy",
+      "custom",
+      "training"
+     ],
+     "sources": [
+      "https://pasadenaailady.com",
+      "https://pasadenaailady.com/work-with-me/"
+     ],
+     "logo": "pasadena-ai-lady.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "Los Angeles",
+     "business": "Strategence AI",
+     "person": "Derek Weaver",
+     "what": "AI strategy and automation",
+     "serves": [
+      "Small business"
+     ],
+     "city": "Los Angeles",
+     "url": "https://www.strategenceai.com",
+     "verified": false,
+     "proof": [],
+     "price": "From $3,000",
+     "tasks": [
+      "training",
+      "strategy",
+      "custom"
+     ],
+     "sources": [
+      "https://www.strategenceai.com",
+      "https://www.strategenceai.com/services"
+     ],
+     "logo": "strategence-ai.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "slug": "orange-county",
+   "name": "Orange County",
+   "areas": [
+    "Orange County"
+   ],
+   "checked": "2026-12-07",
+   "listings": [
+    {
+     "area": "Orange County",
+     "business": "Apexia Global",
+     "person": "Phillip Hollowell",
+     "what": "AI agents and automation for sales, marketing and operations",
+     "serves": [
+      "Small business"
+     ],
+     "city": "Irvine",
+     "url": "https://apexiaglobal.com",
+     "verified": true,
+     "proof": [],
+     "price": "",
+     "tasks": [
+      "strategy",
+      "custom"
+     ],
+     "sources": [
+      "https://apexiaglobal.com"
+     ],
+     "logo": "",
+     "strikes": 0,
+     "hidden": false,
+     "verified_on": "2026-10-22",
+     "confirmed_by": "email from Phillip Hollowell, 2026-10-22",
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "Orange County",
+     "business": "Ashar Advisory",
+     "person": "Henry Ashar",
+     "what": "AI for email, follow-ups and proposals",
+     "serves": [
+      "Small business"
+     ],
+     "city": "Irvine",
+     "url": "https://asharadvisory.com",
+     "verified": false,
+     "proof": [],
+     "price": "$1,800 for the first ten businesses",
+     "tasks": [
+      "training",
+      "strategy",
+      "custom",
+      "docs"
+     ],
+     "sources": [
+      "https://asharadvisory.com"
+     ],
+     "logo": "",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "Orange County",
+     "business": "SafeLab AI Engineering",
+     "person": "Dailin Hu",
+     "what": "AI audits, training and custom builds",
+     "serves": [
+      "Healthcare",
+      "Real estate",
+      "Insurance"
+     ],
+     "city": "Irvine",
+     "url": "https://safelab.dev",
+     "verified": false,
+     "proof": [
+      "Home care agency: scheduling time cut 87%"
+     ],
+     "price": "",
+     "tasks": [
+      "training",
+      "strategy",
+      "custom"
+     ],
+     "sources": [
+      "https://safelab.dev",
+      "https://safelab.dev/insights"
+     ],
+     "logo": "safelab-ai-engineering.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "proof_src": "https://safelab.dev/insights"
+    },
+    {
+     "area": "Orange County",
+     "business": "CognitoStream.AI",
+     "person": "",
+     "what": "AI, IT and automation consulting",
+     "serves": [
+      "Healthcare",
+      "Finance",
+      "Retail"
+     ],
+     "city": "Santa Ana",
+     "url": "https://cognitostream.ai",
+     "verified": false,
+     "proof": [
+      "Saved a services firm $250,000 with Copilot"
+     ],
+     "price": "",
+     "tasks": [
+      "strategy",
+      "custom",
+      "docs"
+     ],
+     "sources": [
+      "https://cognitostream.ai",
+      "https://cognitostream.ai/case-studies",
+      "https://cognitostream.ai/support-plans"
+     ],
+     "logo": "cognitostream-ai.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "proof_src": "https://cognitostream.ai/support-plans"
+    },
+    {
+     "area": "Orange County",
+     "business": "Swavve",
+     "person": "Tristan Palmer",
+     "what": "Links your website, booking and CRM",
+     "serves": [
+      "Small business"
+     ],
+     "city": "Orange County",
+     "url": "https://swavve.com",
+     "verified": false,
+     "proof": [
+      "Clients: KCB Plumbing, Culture OC"
+     ],
+     "price": "",
+     "tasks": [
+      "leads",
+      "custom",
+      "strategy"
+     ],
+     "sources": [
+      "https://swavve.com",
+      "https://swavve.com/services"
+     ],
+     "logo": "",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "proof_src": "https://swavve.com/services"
+    },
+    {
+     "area": "Orange County",
+     "business": "DC AI Solutions",
+     "person": "Darrel Chavez",
+     "what": "AI receptionists, chatbots and automation",
+     "serves": [
+      "Dental",
+      "Law firms",
+      "Home services"
+     ],
+     "city": "Brea",
+     "url": "https://darrelchavezai.com",
+     "verified": false,
+     "proof": [],
+     "price": "",
+     "tasks": [
+      "calls",
+      "leads",
+      "custom",
+      "chatbots",
+      "docs"
+     ],
+     "sources": [
+      "https://darrelchavezai.com",
+      "https://darrelchavezai.com/pricing/"
+     ],
+     "logo": "",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "Orange County",
+     "business": "Stack Consulting AI",
+     "person": "Chad McCluskey",
+     "what": "AI phone agents, chatbots and CRM setup",
+     "serves": [
+      "Restaurants",
+      "Retail",
+      "Small business"
+     ],
+     "city": "San Clemente",
+     "url": "https://stackconsultingai.com",
+     "verified": false,
+     "proof": [
+      "Fix It San Clemente: 40% more appointments"
+     ],
+     "price": "Websites from $3,000",
+     "tasks": [
+      "calls",
+      "leads",
+      "custom",
+      "strategy"
+     ],
+     "sources": [
+      "https://stackconsultingai.com"
+     ],
+     "logo": "stack-consulting-ai.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "proof_src": "https://stackconsultingai.com"
+    },
+    {
+     "area": "Orange County",
+     "business": "Built to Spec AI",
+     "person": "Sebastian Alidad",
+     "what": "Custom AI software and automation builds",
+     "serves": [
+      "Real estate",
+      "Home services",
+      "Health & wellness"
+     ],
+     "city": "Irvine",
+     "url": "https://builttospec.ai",
+     "verified": true,
+     "proof": [
+      "Urban Design Landscape: bids in minutes, not days"
+     ],
+     "price": "$5,000 to $150,000+",
+     "tasks": [
+      "calls",
+      "leads",
+      "custom",
+      "chatbots",
+      "strategy"
+     ],
+     "sources": [
+      "https://builttospec.ai",
+      "https://builttospec.ai/case-studies",
+      "https://builttospec.ai/pricing"
+     ],
+     "logo": "built-to-spec-ai.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "proof_src": "https://builttospec.ai/case-studies",
+     "verified_on": "2026-10-19"
+    },
+    {
+     "area": "Orange County",
+     "business": "EZ Tek Solutions",
+     "person": "",
+     "what": "AI consulting for regulated businesses",
+     "serves": [
+      "Law firms",
+      "Accounting",
+      "Nonprofits"
+     ],
+     "city": "Irvine",
+     "url": "https://ezteksolutions.com",
+     "verified": false,
+     "proof": [],
+     "price": "",
+     "tasks": [
+      "strategy",
+      "training",
+      "custom"
+     ],
+     "sources": [
+      "https://ezteksolutions.com",
+      "https://ezteksolutions.com/services/managed-intelligence-ai-solutions/"
+     ],
+     "logo": "ez-tek-solutions.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "Orange County",
+     "business": "Dorian Media Group",
+     "person": "",
+     "what": "AI consulting and custom builds",
+     "serves": [
+      "Dental",
+      "Healthcare",
+      "Law firms"
+     ],
+     "city": "Newport Beach",
+     "url": "https://dorianmediagroup.com",
+     "verified": false,
+     "proof": [
+      "Built Palm Springs Surf Club's AI receptionist"
+     ],
+     "price": "$997, done in 5 business days",
+     "tasks": [
+      "calls",
+      "custom",
+      "chatbots",
+      "strategy"
+     ],
+     "sources": [
+      "https://dorianmediagroup.com"
+     ],
+     "logo": "dorian-media-group.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "proof_src": "https://dorianmediagroup.com"
+    },
+    {
+     "area": "Orange County",
+     "business": "OCImagine",
+     "person": "",
+     "what": "AI automation, chatbots and custom software",
+     "serves": [
+      "Healthcare",
+      "Law firms",
+      "Real estate"
+     ],
+     "city": "Irvine",
+     "url": "https://ocimagine.com",
+     "verified": false,
+     "proof": [
+      "Built TicketBaba's ticketing app"
+     ],
+     "price": "",
+     "tasks": [
+      "calls",
+      "leads",
+      "strategy",
+      "custom",
+      "chatbots",
+      "docs"
+     ],
+     "sources": [
+      "https://ocimagine.com",
+      "https://ocimagine.com/services/ai"
+     ],
+     "logo": "ocimagine.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "proof_src": "https://ocimagine.com/services/ai"
+    },
+    {
+     "area": "Orange County",
+     "business": "Preferred AI Partners",
+     "person": "Sebastian Alidad",
+     "what": "Finds where AI fits, builds it and trains your team",
+     "serves": [],
+     "city": "Irvine",
+     "url": "https://preferredaipartners.com",
+     "verified": false,
+     "proof": [],
+     "price": "",
+     "tasks": [
+      "strategy",
+      "custom",
+      "training"
+     ],
+     "sources": [
+      "https://preferredaipartners.com"
+     ],
+     "logo": "preferred-ai-partners.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "slug": "miami",
+   "name": "Miami",
+   "areas": [
+    "Miami"
+   ],
+   "checked": "2026-12-07",
+   "listings": [
+    {
+     "area": "Miami",
+     "business": "Eloré Consulting",
+     "person": "Salo Sterental",
+     "what": "Builds and trains AI for businesses",
+     "serves": [
+      "E-commerce",
+      "Manufacturing",
+      "Marketing"
+     ],
+     "city": "Miami",
+     "url": "https://eloreconsulting.com",
+     "verified": false,
+     "proof": [
+      "Suntyx: \"Work that took days now takes minutes\""
+     ],
+     "price": "Workshops from $1,000",
+     "tasks": [
+      "training",
+      "strategy",
+      "custom"
+     ],
+     "sources": [
+      "https://eloreconsulting.com",
+      "https://eloreconsulting.com/ai-consulting-services/"
+     ],
+     "logo": "elor-consulting.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "proof_src": "https://eloreconsulting.com/ai-consulting-services/"
+    },
+    {
+     "area": "Miami",
+     "business": "Skip Busywork",
+     "person": "Joey Montejo",
+     "what": "AI setup and coaching for owners",
+     "serves": [
+      "Law firms",
+      "Accounting",
+      "Small business"
+     ],
+     "city": "Miami",
+     "url": "https://skipbusywork.com",
+     "verified": false,
+     "proof": [],
+     "price": "$50 an hour",
+     "tasks": [
+      "docs",
+      "custom",
+      "strategy"
+     ],
+     "sources": [
+      "https://skipbusywork.com",
+      "https://skipbusywork.com/pricing"
+     ],
+     "logo": "skip-busywork.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "Miami",
+     "business": "Mi Assist AI",
+     "person": "Fahim B. Shad",
+     "what": "AI assistants for daily tasks",
+     "serves": [
+      "Healthcare",
+      "Real estate",
+      "Home services"
+     ],
+     "city": "Miami",
+     "url": "https://miassist.ai",
+     "verified": false,
+     "proof": [
+      "Shopify brand owner: saves 15 hours a week"
+     ],
+     "price": "",
+     "tasks": [
+      "leads",
+      "docs",
+      "custom"
+     ],
+     "sources": [
+      "https://miassist.ai",
+      "https://miassist.ai/reviews"
+     ],
+     "logo": "mi-assist-ai.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "proof_src": "https://miassist.ai/reviews"
+    },
+    {
+     "area": "Miami",
+     "business": "Miami Cyber",
+     "person": "Matt",
+     "what": "AI consulting and cybersecurity",
+     "serves": [
+      "Small business"
+     ],
+     "city": "Miami",
+     "url": "https://miamicyber.tech",
+     "verified": false,
+     "proof": [
+      "Video testimonial from Miller Holding"
+     ],
+     "price": "",
+     "tasks": [
+      "strategy",
+      "custom"
+     ],
+     "sources": [
+      "https://miamicyber.tech",
+      "https://miamicyber.tech/ai-consulting/"
+     ],
+     "logo": "",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "proof_src": "https://miamicyber.tech/ai-consulting/"
+    },
+    {
+     "area": "Miami",
+     "business": "RAM AI",
+     "person": "Ramon Navarro",
+     "what": "AI phone receptionist for your calls",
+     "serves": [
+      "Law firms",
+      "Home services"
+     ],
+     "city": "Cutler Bay",
+     "url": "https://ramaiautomations.com",
+     "verified": false,
+     "proof": [],
+     "price": "$297 a month",
+     "tasks": [
+      "calls",
+      "leads",
+      "custom"
+     ],
+     "sources": [
+      "https://ramaiautomations.com",
+      "https://ramaiautomations.com/pricing"
+     ],
+     "logo": "",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "Miami",
+     "business": "Digismart",
+     "person": "",
+     "what": "Automates calls, texts and review replies",
+     "serves": [
+      "Nonprofits",
+      "Small business"
+     ],
+     "city": "Miami",
+     "url": "https://digismart.io",
+     "verified": false,
+     "proof": [],
+     "price": "From $950",
+     "tasks": [
+      "training",
+      "strategy",
+      "custom",
+      "docs"
+     ],
+     "sources": [
+      "https://digismart.io"
+     ],
+     "logo": "digismart.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "Miami",
+     "business": "Authority AI",
+     "person": "Juan Ortega and Allen Levin",
+     "what": "AI automation and marketing",
+     "serves": [
+      "Healthcare",
+      "Law firms",
+      "Construction"
+     ],
+     "city": "Fort Lauderdale",
+     "url": "https://authorityai.ai",
+     "verified": false,
+     "proof": [
+      "Client: Jess Electric"
+     ],
+     "price": "",
+     "tasks": [],
+     "sources": [
+      "https://authorityai.ai"
+     ],
+     "logo": "authority-ai.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "proof_src": "https://authorityai.ai"
+    },
+    {
+     "area": "Miami",
+     "business": "Align & Innovate",
+     "person": "Chris Baker",
+     "what": "Part-time AI strategy for founders and nonprofits",
+     "serves": [
+      "Nonprofits"
+     ],
+     "city": "Fort Lauderdale",
+     "url": "https://aligninnovate.com",
+     "verified": false,
+     "proof": [],
+     "price": "",
+     "tasks": [
+      "strategy",
+      "custom",
+      "leads"
+     ],
+     "sources": [
+      "https://aligninnovate.com",
+      "https://aligninnovate.com/services"
+     ],
+     "logo": "align-innovate.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "Miami",
+     "business": "1mpact Technology Consulting",
+     "person": "Rose Fasanelli and Vanessa Ballarte",
+     "what": "AI strategy and automation",
+     "serves": [
+      "Real estate",
+      "Home services",
+      "Construction"
+     ],
+     "city": "Davie",
+     "url": "https://1mpact-tc.com",
+     "verified": false,
+     "proof": [
+      "Built AI dashboards for Bravo Commercial"
+     ],
+     "price": "",
+     "tasks": [
+      "strategy",
+      "custom",
+      "training"
+     ],
+     "sources": [
+      "https://1mpact-tc.com",
+      "https://1mpact-tc.com/why-choose-us"
+     ],
+     "logo": "1mpact-technology-consulting.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "proof_src": "https://1mpact-tc.com/why-choose-us"
+    },
+    {
+     "area": "Miami",
+     "business": "Pisano Designer",
+     "person": "Radu Pisano",
+     "what": "Sets up AI and automation for you",
+     "serves": [
+      "Small business"
+     ],
+     "city": "Delray Beach",
+     "url": "https://pisanodesigner.com",
+     "verified": false,
+     "proof": [],
+     "price": "From $750",
+     "tasks": [
+      "calls",
+      "strategy",
+      "custom"
+     ],
+     "sources": [
+      "https://pisanodesigner.com"
+     ],
+     "logo": "pisano-designer.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "Miami",
+     "business": "AI-Powered Consulting",
+     "person": "Matt Almassian",
+     "what": "Changes how you work so AI helps",
+     "serves": [
+      "Finance",
+      "Professional services"
+     ],
+     "city": "Palm Beach Gardens",
+     "url": "https://aipoweredconsulting.ai",
+     "verified": false,
+     "proof": [
+      "Legal Knights: 1,200 hours saved a year"
+     ],
+     "price": "From $5,000",
+     "tasks": [
+      "training",
+      "strategy",
+      "custom",
+      "docs"
+     ],
+     "sources": [
+      "https://aipoweredconsulting.ai",
+      "https://aipoweredconsulting.ai/success-stories/case-studies"
+     ],
+     "logo": "ai-powered-consulting.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "proof_src": "https://aipoweredconsulting.ai/success-stories/case-studies"
+    },
+    {
+     "area": "Miami",
+     "business": "Geek @ Your Spot",
+     "person": "",
+     "what": "AI built into the tools you already use",
+     "serves": [
+      "Accounting",
+      "Small business",
+      "Marketing"
+     ],
+     "city": "Delray Beach",
+     "url": "https://geekatyourspot.com",
+     "verified": false,
+     "proof": [],
+     "price": "",
+     "tasks": [
+      "calls",
+      "leads",
+      "chatbots",
+      "custom",
+      "strategy",
+      "docs"
+     ],
+     "sources": [
+      "https://geekatyourspot.com"
+     ],
+     "logo": "geek-at-your-spot.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "lid_name": "Geek At Your Spot"
+    }
+   ]
+  },
+  {
+   "slug": "dallas",
+   "name": "Dallas-Fort Worth",
+   "areas": [
+    "Dallas-Fort Worth"
+   ],
+   "checked": "2026-12-07",
+   "listings": [
+    {
+     "area": "Dallas-Fort Worth",
+     "business": "Cowtown US AI Foundry",
+     "person": "Avik",
+     "what": "Builds custom AI tools for local businesses",
+     "serves": [
+      "Real estate",
+      "Manufacturing",
+      "Logistics"
+     ],
+     "city": "Fort Worth",
+     "url": "https://www.cowtown.us",
+     "verified": false,
+     "proof": [],
+     "price": "",
+     "tasks": [
+      "custom",
+      "chatbots",
+      "docs"
+     ],
+     "sources": [
+      "https://www.cowtown.us"
+     ],
+     "logo": "cowtown-us-ai-foundry.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "Dallas-Fort Worth",
+     "business": "Revenue With AI",
+     "person": "Jason Wall",
+     "what": "Automated follow-ups so fewer sales slip",
+     "serves": [
+      "Dental",
+      "Healthcare",
+      "Real estate"
+     ],
+     "city": "Dallas",
+     "url": "https://revenuewithai.com",
+     "verified": false,
+     "proof": [],
+     "price": "",
+     "tasks": [
+      "calls",
+      "leads",
+      "strategy",
+      "custom"
+     ],
+     "sources": [
+      "https://revenuewithai.com",
+      "https://revenuewithai.com/services/"
+     ],
+     "logo": "revenue-with-ai.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "Dallas-Fort Worth",
+     "business": "DFW AI",
+     "person": "Brad Williams",
+     "what": "Builds AI systems for business owners",
+     "serves": [
+      "Law firms",
+      "Home services",
+      "Manufacturing"
+     ],
+     "city": "DFW",
+     "url": "https://dfwai.com",
+     "verified": false,
+     "proof": [
+      "Showed a roofer why one job ran $11,200 over"
+     ],
+     "price": "",
+     "tasks": [
+      "custom",
+      "strategy"
+     ],
+     "sources": [
+      "https://dfwai.com",
+      "https://dfwai.com/builds"
+     ],
+     "logo": "dfw-ai.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "proof_src": "https://dfwai.com/builds"
+    },
+    {
+     "area": "Dallas-Fort Worth",
+     "business": "CelesteTek",
+     "person": "Victor Reyes",
+     "what": "Automation with Microsoft AI tools",
+     "serves": [
+      "Small business"
+     ],
+     "city": "Dallas",
+     "url": "https://www.celestetek.com/services/ai-automation",
+     "verified": false,
+     "proof": [
+      "Kaiser Family Foundation: cut $30K a year in costs"
+     ],
+     "price": "",
+     "tasks": [
+      "custom",
+      "docs"
+     ],
+     "sources": [
+      "https://www.celestetek.com/services/ai-automation",
+      "https://www.celestetek.com/case-studies"
+     ],
+     "logo": "celestetek.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "proof_src": "https://www.celestetek.com/services/ai-automation"
+    },
+    {
+     "area": "Dallas-Fort Worth",
+     "business": "Dallas AI Company",
+     "person": "Jason Baird",
+     "what": "Builds practical AI systems for local businesses",
+     "serves": [
+      "Restaurants",
+      "Small business"
+     ],
+     "city": "DFW",
+     "url": "https://dallasaicompany.com",
+     "verified": true,
+     "proof": [],
+     "price": "",
+     "tasks": [
+      "calls",
+      "leads",
+      "strategy",
+      "custom",
+      "chatbots",
+      "docs"
+     ],
+     "sources": [
+      "https://dallasaicompany.com",
+      "https://dallasaicompany.com/case-studies/"
+     ],
+     "logo": "dallas-ai-company.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "verified_on": "2026-10-18"
+    },
+    {
+     "area": "Dallas-Fort Worth",
+     "business": "Create A Legacy",
+     "person": "Shawn Mahdavi",
+     "what": "Builds CRM, AI agents and marketing automation",
+     "serves": [
+      "Healthcare",
+      "Real estate",
+      "Home services"
+     ],
+     "city": "Plano",
+     "url": "https://www.createalegacy.co",
+     "verified": false,
+     "proof": [],
+     "price": "",
+     "tasks": [
+      "calls",
+      "leads",
+      "training",
+      "strategy",
+      "custom",
+      "docs"
+     ],
+     "sources": [
+      "https://www.createalegacy.co",
+      "https://www.createalegacy.co/demos"
+     ],
+     "logo": "create-a-legacy.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "Dallas-Fort Worth",
+     "business": "Cloud 33and3",
+     "person": "Russell Ware",
+     "what": "Builds AI follow-up, booking and reminder systems",
+     "serves": [
+      "Real estate",
+      "Home services",
+      "Construction"
+     ],
+     "city": "Prosper",
+     "url": "https://cloud33and3.com",
+     "verified": false,
+     "proof": [
+      "Law firm: 70 new consultations in 40 days"
+     ],
+     "price": "",
+     "tasks": [
+      "calls",
+      "leads",
+      "custom",
+      "chatbots"
+     ],
+     "sources": [
+      "https://cloud33and3.com",
+      "https://cloud33and3.com/ai_agents_voice_chat"
+     ],
+     "logo": "cloud-33and3.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "proof_src": "https://cloud33and3.com/ai_agents_voice_chat"
+    },
+    {
+     "area": "Dallas-Fort Worth",
+     "business": "HiVergent AI",
+     "person": "Nathan Brown",
+     "what": "AI phone, CRM and follow-up setup",
+     "serves": [
+      "Small business"
+     ],
+     "city": "Fairview",
+     "url": "https://hivergentai.com",
+     "verified": false,
+     "proof": [],
+     "price": "$497 a month",
+     "tasks": [
+      "calls",
+      "leads",
+      "training",
+      "strategy",
+      "custom"
+     ],
+     "sources": [
+      "https://hivergentai.com",
+      "https://hivergentai.com/pricing"
+     ],
+     "logo": "hivergent-ai.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "Dallas-Fort Worth",
+     "business": "Clarion Solutions",
+     "person": "Stan W.",
+     "what": "Builds AI lead follow-up and custom CRMs",
+     "serves": [
+      "Small business"
+     ],
+     "city": "McKinney",
+     "url": "https://www.clarionsol.com/ai-services",
+     "verified": false,
+     "proof": [],
+     "price": "$1,500 a month",
+     "tasks": [
+      "leads",
+      "training"
+     ],
+     "sources": [
+      "https://www.clarionsol.com/ai-services",
+      "https://www.clarionsol.com/shop"
+     ],
+     "logo": "clarion-solutions.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "Dallas-Fort Worth",
+     "business": "Jade Levitt Consulting",
+     "person": "Jade Levitt",
+     "what": "AI automation strategy for founder-led businesses",
+     "serves": [
+      "Healthcare",
+      "Small business"
+     ],
+     "city": "Dallas",
+     "url": "https://jadelevittconsulting.com/dallas-ai-consultant-for-founder-led-businesses",
+     "verified": false,
+     "proof": [
+      "Nurture Neuroscience: 15-20 hours saved a week"
+     ],
+     "price": "",
+     "tasks": [
+      "strategy"
+     ],
+     "sources": [
+      "https://jadelevittconsulting.com/dallas-ai-consultant-for-founder-led-businesses",
+      "https://jadelevittconsulting.com/nurture-neuroscience-case-study",
+      "https://jadelevittconsulting.com/enlightenmd-case-study"
+     ],
+     "logo": "jade-levitt-consulting.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "proof_src": "https://jadelevittconsulting.com/dallas-ai-consultant-for-founder-led-businesses"
+    },
+    {
+     "area": "Dallas-Fort Worth",
+     "business": "AI Abundance",
+     "person": "Ken Hamilton",
+     "what": "AI phone agents and custom software",
+     "serves": [
+      "Small business"
+     ],
+     "city": "Grapevine",
+     "url": "https://ai-abundance.com",
+     "verified": false,
+     "proof": [],
+     "price": "",
+     "tasks": [
+      "calls",
+      "leads",
+      "strategy",
+      "custom",
+      "docs"
+     ],
+     "sources": [
+      "https://ai-abundance.com",
+      "https://ai-abundance.com/showcase"
+     ],
+     "logo": "ai-abundance.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "Dallas-Fort Worth",
+     "business": "GXB",
+     "person": "Christian Genco and Ricky Bureau",
+     "what": "Custom AI systems, paid on results",
+     "serves": [],
+     "city": "Dallas",
+     "url": "https://gxb.vc",
+     "verified": false,
+     "proof": [],
+     "price": "",
+     "tasks": [
+      "strategy",
+      "custom"
+     ],
+     "sources": [
+      "https://gxb.vc"
+     ],
+     "logo": "gxb.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "slug": "san-diego",
+   "name": "San Diego",
+   "areas": [
+    "San Diego"
+   ],
+   "checked": "2026-12-07",
+   "listings": [
+    {
+     "area": "San Diego",
+     "business": "Zonca AI Consulting",
+     "person": "Andrea Zonca",
+     "what": "AI automation setup for small businesses",
+     "serves": [
+      "Small business"
+     ],
+     "city": "San Diego",
+     "url": "https://zonca.dev",
+     "verified": false,
+     "proof": [
+      "Automation for the Italian School of San Diego"
+     ],
+     "price": "",
+     "tasks": [
+      "custom",
+      "docs"
+     ],
+     "sources": [
+      "https://zonca.dev",
+      "https://zonca.dev/ai/index.html"
+     ],
+     "logo": "zonca-ai-consulting.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "proof_src": "https://zonca.dev/ai/index.html"
+    },
+    {
+     "area": "San Diego",
+     "business": "AI Upside Group",
+     "person": "Kenneth Tolcou",
+     "what": "AI audits, automation and training",
+     "serves": [
+      "Small business"
+     ],
+     "city": "San Diego",
+     "url": "https://aiupsidegroup.com",
+     "verified": false,
+     "proof": [],
+     "price": "From $500",
+     "tasks": [
+      "strategy",
+      "training",
+      "custom"
+     ],
+     "sources": [
+      "https://aiupsidegroup.com"
+     ],
+     "logo": "ai-upside-group.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "San Diego",
+     "business": "San Diego AI Consultant",
+     "person": "Sean Goss",
+     "what": "Checks whether AI is worth it for you",
+     "serves": [
+      "Small business"
+     ],
+     "city": "San Diego",
+     "url": "https://sandiegoaiconsultant.com",
+     "verified": false,
+     "proof": [],
+     "price": "From $4,500",
+     "tasks": [
+      "strategy",
+      "custom"
+     ],
+     "sources": [
+      "https://sandiegoaiconsultant.com"
+     ],
+     "logo": "",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "San Diego",
+     "business": "Applied Intelligence",
+     "person": "Colby Whitted",
+     "what": "AI strategy sessions and automation builds",
+     "serves": [],
+     "city": "San Diego",
+     "url": "https://appliedintelligencesystems.com",
+     "verified": true,
+     "proof": [],
+     "price": "From $500",
+     "tasks": [
+      "strategy",
+      "custom",
+      "leads",
+      "docs"
+     ],
+     "sources": [
+      "https://appliedintelligencesystems.com",
+      "https://appliedintelligencesystems.com/about/"
+     ],
+     "logo": "applied-intelligence.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "verified_on": "2026-10-16"
+    },
+    {
+     "area": "San Diego",
+     "business": "IndustrialAX",
+     "person": "",
+     "what": "Custom AI agents and process automation",
+     "serves": [
+      "Healthcare",
+      "Law firms",
+      "Real estate"
+     ],
+     "city": "San Diego",
+     "url": "https://industrialax.com",
+     "verified": false,
+     "proof": [
+      "Built JurisCase, an AI legal platform"
+     ],
+     "price": "",
+     "tasks": [
+      "calls",
+      "leads",
+      "strategy",
+      "custom",
+      "docs"
+     ],
+     "sources": [
+      "https://industrialax.com",
+      "https://industrialax.com/ai-automation"
+     ],
+     "logo": "industrialax.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "proof_src": "https://industrialax.com/ai-automation"
+    },
+    {
+     "area": "San Diego",
+     "business": "Prometheus AI",
+     "person": "Eddie Revollo",
+     "what": "Operations reviews and AI automation",
+     "serves": [],
+     "city": "San Diego",
+     "url": "https://promx.ai",
+     "verified": false,
+     "proof": [],
+     "price": "",
+     "tasks": [
+      "calls",
+      "training",
+      "strategy",
+      "custom"
+     ],
+     "sources": [
+      "https://promx.ai",
+      "https://promx.ai/capabilities"
+     ],
+     "logo": "prometheus-ai.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "San Diego",
+     "business": "Brock Endeavors",
+     "person": "Cameron Brock",
+     "what": "Uses AI to fix real business problems",
+     "serves": [
+      "Law firms",
+      "Restaurants",
+      "Construction"
+     ],
+     "city": "San Diego",
+     "url": "https://brockendeavors.com",
+     "verified": true,
+     "proof": [],
+     "price": "",
+     "tasks": [
+      "custom",
+      "chatbots",
+      "training",
+      "strategy",
+      "docs"
+     ],
+     "sources": [
+      "https://brockendeavors.com"
+     ],
+     "logo": "brock-endeavors.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "verified_on": "2026-10-18"
+    },
+    {
+     "area": "San Diego",
+     "business": "San Diego AI Help",
+     "person": "",
+     "what": "AI that answers leads and books appointments",
+     "serves": [
+      "Healthcare",
+      "Real estate",
+      "Home services"
+     ],
+     "city": "San Diego",
+     "url": "https://sandiegoai.help",
+     "verified": false,
+     "proof": [],
+     "price": "$473 a month",
+     "tasks": [
+      "leads",
+      "custom"
+     ],
+     "sources": [
+      "https://sandiegoai.help",
+      "https://sandiegoai.help/about/"
+     ],
+     "logo": "san-diego-ai-help.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "San Diego",
+     "business": "San Diego AI",
+     "person": "James Schlauch",
+     "what": "AI consulting and setup, problem first",
+     "serves": [],
+     "city": "San Diego",
+     "url": "https://san-diego-ai.com",
+     "verified": false,
+     "proof": [],
+     "price": "",
+     "tasks": [
+      "strategy",
+      "training",
+      "custom"
+     ],
+     "sources": [
+      "https://san-diego-ai.com",
+      "https://san-diego-ai.com/pricing",
+      "https://san-diego-ai.com/work"
+     ],
+     "logo": "san-diego-ai.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "San Diego",
+     "business": "Carlsbad AI",
+     "person": "Larkin Kenney",
+     "what": "Automation to cut admin time",
+     "serves": [
+      "Small business"
+     ],
+     "city": "Carlsbad",
+     "url": "https://carlsbadwebai.com",
+     "verified": false,
+     "proof": [
+      "Built OMBAC Rugby's website"
+     ],
+     "price": "From $299",
+     "tasks": [
+      "chatbots",
+      "custom",
+      "leads"
+     ],
+     "sources": [
+      "https://carlsbadwebai.com",
+      "https://carlsbadwebai.com/pricing",
+      "https://carlsbadwebai.com/work"
+     ],
+     "logo": "carlsbad-ai.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "proof_src": "https://carlsbadwebai.com/pricing"
+    }
+   ]
+  },
+  {
+   "slug": "chicago",
+   "name": "Chicago",
+   "areas": [
+    "Chicago"
+   ],
+   "checked": "2026-12-07",
+   "listings": [
+    {
+     "area": "Chicago",
+     "business": "AlphaFlow Consulting",
+     "person": "Neeraj Chemburkar",
+     "what": "Builds custom AI agents and workflow automation",
+     "serves": [
+      "Law firms",
+      "Real estate",
+      "Accounting"
+     ],
+     "city": "Chicago",
+     "url": "https://goalphaflow.com",
+     "verified": false,
+     "proof": [
+      "Moved 1,071 client records for a transport company"
+     ],
+     "price": "",
+     "tasks": [
+      "calls",
+      "leads",
+      "custom",
+      "chatbots",
+      "docs"
+     ],
+     "sources": [
+      "https://goalphaflow.com"
+     ],
+     "logo": "alphaflow-consulting.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "proof_src": "https://goalphaflow.com"
+    },
+    {
+     "area": "Chicago",
+     "business": "Keystone AI",
+     "person": "David Lai",
+     "what": "AI helpers that keep an eye on your data",
+     "serves": [
+      "Construction",
+      "Manufacturing"
+     ],
+     "city": "Chicago",
+     "url": "https://keystoneai.io",
+     "verified": true,
+     "proof": [],
+     "price": "",
+     "tasks": [
+      "calls",
+      "chatbots",
+      "training",
+      "strategy",
+      "custom",
+      "docs"
+     ],
+     "sources": [
+      "https://keystoneai.io",
+      "https://keystoneai.io/guides/custom-ai-agent-cost-2026/"
+     ],
+     "logo": "keystone-ai.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "verified_on": "2026-10-18"
+    },
+    {
+     "area": "Chicago",
+     "business": "Nextera Consulting",
+     "person": "Noah Dolinko",
+     "what": "AI workflow automation",
+     "serves": [],
+     "city": "Chicago",
+     "url": "https://nexteraconsult.com",
+     "verified": false,
+     "proof": [
+      "Psychotherapy client: project done in 2 weeks"
+     ],
+     "price": "",
+     "tasks": [
+      "leads",
+      "strategy",
+      "custom",
+      "docs"
+     ],
+     "sources": [
+      "https://nexteraconsult.com"
+     ],
+     "logo": "nextera-consulting.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "proof_src": "https://nexteraconsult.com"
+    },
+    {
+     "area": "Chicago",
+     "business": "Explained Consulting",
+     "person": "Naveen Aggarwal",
+     "what": "AI receptionists, custom chatbots and automation",
+     "serves": [
+      "Home services",
+      "Professional services"
+     ],
+     "city": "Naperville",
+     "url": "https://explained.consulting",
+     "verified": false,
+     "proof": [
+      "Grout Medic: AI answered 400+ calls, booked 200 jobs"
+     ],
+     "price": "$995 a month",
+     "tasks": [
+      "calls",
+      "leads",
+      "custom",
+      "chatbots",
+      "docs"
+     ],
+     "sources": [
+      "https://explained.consulting",
+      "https://explained.consulting/ai-team/receptionist"
+     ],
+     "logo": "explained-consulting.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "proof_src": "https://explained.consulting/ai-team/receptionist"
+    },
+    {
+     "area": "Chicago",
+     "business": "Expert Management Group",
+     "person": "",
+     "what": "AI agents, chatbots and dashboards",
+     "serves": [
+      "Healthcare",
+      "Accounting",
+      "Retail"
+     ],
+     "city": "Schaumburg",
+     "url": "https://expertmanagementai.net",
+     "verified": false,
+     "proof": [
+      "Schaumburg MarketPlace: 60% faster replies"
+     ],
+     "price": "Plans from $49 a month",
+     "tasks": [
+      "calls",
+      "leads",
+      "training",
+      "strategy",
+      "custom",
+      "chatbots",
+      "docs"
+     ],
+     "sources": [
+      "https://expertmanagementai.net",
+      "https://www.expertmanagementai.net/pricing",
+      "https://www.expertmanagementai.net/clients"
+     ],
+     "logo": "expert-management-group.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "proof_src": "https://www.expertmanagementai.net/clients"
+    },
+    {
+     "area": "Chicago",
+     "business": "ProdigyTeks",
+     "person": "Paco Lebron",
+     "what": "AI consulting plus IT support",
+     "serves": [
+      "Law firms",
+      "Real estate",
+      "Construction"
+     ],
+     "city": "Chicago",
+     "url": "https://prodigyteks.com",
+     "verified": false,
+     "proof": [],
+     "price": "",
+     "tasks": [
+      "strategy",
+      "custom",
+      "chatbots"
+     ],
+     "sources": [
+      "https://prodigyteks.com",
+      "https://prodigyteks.com/services/ai-consulting/"
+     ],
+     "logo": "prodigyteks.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "Chicago",
+     "business": "Dooder Digital",
+     "person": "Peter Schliesmann",
+     "what": "AI advice, data setup and automation",
+     "serves": [
+      "Healthcare",
+      "Law firms",
+      "Finance"
+     ],
+     "city": "Park Ridge",
+     "url": "https://dooderdigital.com",
+     "verified": false,
+     "proof": [
+      "Wealth firm: compliance work cut from 26 to 2.8 hours"
+     ],
+     "price": "",
+     "tasks": [
+      "strategy",
+      "custom",
+      "docs"
+     ],
+     "sources": [
+      "https://dooderdigital.com",
+      "https://dooderdigital.com/case-studies",
+      "https://dooderdigital.com/pricing"
+     ],
+     "logo": "dooder-digital.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "proof_src": "https://dooderdigital.com/case-studies"
+    },
+    {
+     "area": "Chicago",
+     "business": "Chicago AI",
+     "person": "",
+     "what": "Low-cost AI chatbots and automation",
+     "serves": [
+      "E-commerce"
+     ],
+     "city": "Chicago",
+     "url": "https://chicagoai.io",
+     "verified": false,
+     "proof": [],
+     "price": "",
+     "tasks": [
+      "leads",
+      "chatbots",
+      "custom"
+     ],
+     "sources": [
+      "https://chicagoai.io",
+      "https://chicagoai.io/newton",
+      "https://chicagoai.io/archimedes"
+     ],
+     "logo": "chicago-ai.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "Chicago",
+     "business": "Syntora",
+     "person": "Parker Gawne",
+     "what": "Custom AI agents and automation",
+     "serves": [
+      "Healthcare",
+      "Law firms",
+      "Accounting"
+     ],
+     "city": "Chicago",
+     "url": "https://syntora.io",
+     "verified": false,
+     "proof": [],
+     "price": "",
+     "tasks": [
+      "custom",
+      "strategy"
+     ],
+     "sources": [
+      "https://syntora.io",
+      "https://syntora.io/case-studies",
+      "https://syntora.io/pricing"
+     ],
+     "logo": "syntora.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "hidden": false
+    }
+   ]
+  },
+  {
+   "slug": "new-york",
+   "name": "New York",
+   "areas": [
+    "New York"
+   ],
+   "checked": "2026-12-07",
+   "listings": [
+    {
+     "area": "New York",
+     "business": "Simple4u",
+     "person": "Slava",
+     "what": "Builds working AI agents for businesses",
+     "serves": [
+      "E-commerce",
+      "Hospitality"
+     ],
+     "city": "Brooklyn",
+     "url": "https://simple4u.io",
+     "verified": false,
+     "proof": [
+      "World Spa, Brooklyn: about 130,000 visits a month"
+     ],
+     "price": "$3,000 setup, $1,200 a month",
+     "tasks": [
+      "chatbots",
+      "custom",
+      "leads"
+     ],
+     "sources": [
+      "https://simple4u.io/",
+      "https://simple4u.io/projects",
+      "https://simple4u.io/projects/worldspa",
+      "https://simple4u.io/booking-funnel"
+     ],
+     "logo": "simple4u.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "proof_src": "https://simple4u.io/projects/worldspa"
+    },
+    {
+     "area": "New York",
+     "business": "AI Consulting NYC",
+     "person": "Mo Iqbal",
+     "what": "AI systems that take work off your staff",
+     "serves": [
+      "Healthcare",
+      "Law firms",
+      "Real estate"
+     ],
+     "city": "Brooklyn",
+     "url": "https://aiconsulting.nyc",
+     "verified": false,
+     "proof": [],
+     "price": "From $1,000",
+     "tasks": [
+      "strategy",
+      "custom",
+      "chatbots",
+      "docs",
+      "leads",
+      "training"
+     ],
+     "sources": [
+      "https://aiconsulting.nyc/",
+      "https://aiconsulting.nyc/about.html",
+      "https://aiconsulting.nyc/ai-automation-agency-nyc.html",
+      "https://aiconsulting.nyc/templates/invoice-processing.html"
+     ],
+     "logo": "ai-consulting-nyc.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "New York",
+     "business": "Byteflows Consultancy",
+     "person": "",
+     "what": "AI agents for business workflows",
+     "serves": [],
+     "city": "Manhattan",
+     "url": "https://byteflows.com",
+     "verified": false,
+     "proof": [],
+     "price": "",
+     "tasks": [
+      "strategy",
+      "custom",
+      "training"
+     ],
+     "sources": [
+      "https://www.byteflows.com/",
+      "https://www.byteflows.com/case-studies/",
+      "https://www.byteflows.com/about/",
+      "https://www.byteflows.com/ai-consultancy-nyc/",
+      "https://www.byteflows.com/agentic-ai-consulting/"
+     ],
+     "logo": "",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "New York",
+     "business": "SP AI Consultancy",
+     "person": "Sara Carneiro Parrode",
+     "what": "AI coaching for leaders and teams",
+     "serves": [
+      "Nonprofits",
+      "Small business",
+      "Education"
+     ],
+     "city": "Rye",
+     "url": "https://inmotion-coaching.com",
+     "verified": false,
+     "proof": [
+      "Testimonial from a Wedbush Securities client"
+     ],
+     "price": "",
+     "tasks": [
+      "training",
+      "strategy",
+      "custom"
+     ],
+     "sources": [
+      "https://www.inmotion-coaching.com/",
+      "https://www.inmotion-coaching.com/testimonials-1",
+      "https://www.inmotion-coaching.com/services"
+     ],
+     "logo": "",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "proof_src": "https://www.inmotion-coaching.com/testimonials-1"
+    },
+    {
+     "area": "New York",
+     "business": "AIthical.Pro",
+     "person": "Jay Batra",
+     "what": "Part-time Chief AI Officer who builds AI systems",
+     "serves": [
+      "Law firms",
+      "Real estate",
+      "Home services"
+     ],
+     "city": "Weehawken",
+     "url": "https://aithical.pro",
+     "verified": false,
+     "proof": [],
+     "price": "",
+     "tasks": [
+      "strategy",
+      "leads",
+      "custom"
+     ],
+     "sources": [
+      "https://aithical.pro",
+      "https://aithical.pro/results",
+      "https://aithical.pro/services",
+      "https://aithical.pro/sales-growth-engine"
+     ],
+     "logo": "aithical-pro.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "New York",
+     "business": "The AI Guy From LI",
+     "person": "Matt Malley",
+     "what": "Showing up in AI answers, plus automatic follow-up",
+     "serves": [
+      "Home services"
+     ],
+     "city": "Wantagh",
+     "url": "https://theaiguyfromli.com",
+     "verified": false,
+     "proof": [
+      "The Art of Epoxy: rebuilt site, 94 pages"
+     ],
+     "price": "From $999",
+     "tasks": [
+      "calls",
+      "leads",
+      "strategy",
+      "custom",
+      "training"
+     ],
+     "sources": [
+      "https://theaiguyfromli.com",
+      "https://theaiguyfromli.com/case-study-art-of-epoxy",
+      "https://theaiguyfromli.com/case-study-ligf",
+      "https://theaiguyfromli.com/ai-for-sales-teams"
+     ],
+     "logo": "",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "proof_src": "https://theaiguyfromli.com/case-study-art-of-epoxy"
+    },
+    {
+     "area": "New York",
+     "business": "TZDesignstudio",
+     "person": "Patrick Trzcienski",
+     "what": "Custom AI dashboards with no monthly software fees",
+     "serves": [
+      "Healthcare",
+      "Construction"
+     ],
+     "city": "Levittown",
+     "url": "https://tzdesignstudio.com",
+     "verified": false,
+     "proof": [
+      "Flawless Masonry: one page replaced 3 calls a day"
+     ],
+     "price": "",
+     "tasks": [
+      "custom",
+      "leads",
+      "training"
+     ],
+     "sources": [
+      "https://tzdesignstudio.com",
+      "https://tzdesignstudio.com/ai-services/ai-consulting"
+     ],
+     "logo": "",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "proof_src": "https://tzdesignstudio.com/ai-services/ai-consulting"
+    },
+    {
+     "area": "New York",
+     "business": "Logic AI Studio",
+     "person": "",
+     "what": "Custom AI built for each business",
+     "serves": [
+      "Healthcare",
+      "Law firms",
+      "Real estate"
+     ],
+     "city": "Long Island",
+     "url": "https://logicaistudio.com",
+     "verified": false,
+     "proof": [
+      "Suffolk County roofer: stopped losing 30% of leads"
+     ],
+     "price": "",
+     "tasks": [
+      "calls",
+      "leads",
+      "strategy",
+      "custom",
+      "chatbots",
+      "docs"
+     ],
+     "sources": [
+      "https://logicaistudio.com",
+      "https://logicaistudio.com/services.php",
+      "https://logicaistudio.com/what-we-can-do.php"
+     ],
+     "logo": "",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "proof_src": "https://logicaistudio.com/what-we-can-do.php"
+    }
+   ]
+  },
+  {
+   "slug": "san-francisco",
+   "name": "San Francisco Bay Area",
+   "areas": [
+    "San Francisco Bay Area"
+   ],
+   "checked": "2026-12-07",
+   "listings": [
+    {
+     "area": "San Francisco Bay Area",
+     "business": "CoCo Noir Labs",
+     "person": "Alicia Kidd",
+     "what": "AI strategy and automation for small organizations",
+     "serves": [
+      "Hospitality",
+      "Retail"
+     ],
+     "city": "Oakland",
+     "url": "https://coconoirlabs.com",
+     "verified": false,
+     "proof": [],
+     "price": "",
+     "tasks": [
+      "strategy",
+      "custom"
+     ],
+     "logo": "",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "San Francisco Bay Area",
+     "business": "Fabrica Collective",
+     "person": "Mark Fallows",
+     "what": "AI strategy, setup and executive coaching",
+     "serves": [],
+     "city": "San Rafael",
+     "url": "https://fabricacollective.com",
+     "verified": false,
+     "proof": [],
+     "price": "",
+     "tasks": [
+      "strategy",
+      "training",
+      "custom"
+     ],
+     "logo": "",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "San Francisco Bay Area",
+     "business": "Marin AI Implementation & Training",
+     "person": "Kelan Bomar",
+     "what": "Builds AI automations with you, then trains your team",
+     "serves": [
+      "Small business"
+     ],
+     "city": "Fairfax",
+     "url": "https://marinaiconsulting.com",
+     "verified": false,
+     "proof": [],
+     "price": "",
+     "tasks": [
+      "training",
+      "custom"
+     ],
+     "logo": "marin-ai-implementation-training.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "San Francisco Bay Area",
+     "business": "BG2.AI",
+     "person": "Anjana Manian and Padmapriya Parthasarathy",
+     "what": "AI workflow automation for businesses",
+     "serves": [
+      "Professional services"
+     ],
+     "city": "Milpitas",
+     "url": "https://bg2.ai",
+     "verified": false,
+     "proof": [],
+     "price": "",
+     "tasks": [
+      "custom",
+      "docs"
+     ],
+     "logo": "",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "San Francisco Bay Area",
+     "business": "Kestrel",
+     "person": "Tim",
+     "what": "Custom AI agents for small businesses",
+     "serves": [
+      "Small business"
+     ],
+     "city": "San Jose",
+     "url": "https://heykestrel.com",
+     "verified": false,
+     "proof": [],
+     "price": "",
+     "tasks": [
+      "custom",
+      "leads"
+     ],
+     "logo": "kestrel.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "San Francisco Bay Area",
+     "business": "Justin GPT",
+     "person": "Justin Parnell",
+     "what": "AI agents built into sales teams",
+     "serves": [],
+     "city": "Bay Area",
+     "url": "https://justingpt.ai",
+     "verified": false,
+     "proof": [],
+     "price": "",
+     "tasks": [
+      "custom",
+      "leads"
+     ],
+     "logo": "justin-gpt.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "San Francisco Bay Area",
+     "business": "NimbleOps",
+     "person": "Michael Broome",
+     "what": "AI for scheduling, invoicing and client messages",
+     "serves": [
+      "Construction",
+      "Real estate",
+      "Home services"
+     ],
+     "city": "Clayton",
+     "url": "https://nimbleops.ai",
+     "verified": false,
+     "proof": [],
+     "price": "",
+     "tasks": [
+      "docs",
+      "leads",
+      "custom"
+     ],
+     "logo": "nimbleops.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "San Francisco Bay Area",
+     "business": "Dyalog AI",
+     "person": "Alberto Silva",
+     "what": "AI front desk that answers calls 24/7",
+     "serves": [
+      "Construction",
+      "Home services"
+     ],
+     "city": "Berkeley",
+     "url": "https://godyalog.com",
+     "verified": false,
+     "proof": [],
+     "price": "",
+     "tasks": [
+      "calls",
+      "leads"
+     ],
+     "logo": "dyalog-ai.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    }
+   ]
+  },
+  {
+   "slug": "philadelphia",
+   "name": "Philadelphia",
+   "areas": [
+    "Philadelphia"
+   ],
+   "checked": "2026-12-07",
+   "listings": [
+    {
+     "area": "Philadelphia",
+     "business": "spktr",
+     "person": "Alex Smith",
+     "what": "Finds the slow work and builds AI tools for it",
+     "serves": [
+      "Small business"
+     ],
+     "city": "Phoenixville",
+     "url": "https://spktr.ai",
+     "verified": false,
+     "tasks": [
+      "strategy",
+      "custom"
+     ],
+     "proof": [],
+     "price": "",
+     "logo": "spktr.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "Philadelphia",
+     "business": "Evolve Local AI",
+     "person": "Colin Schleeper",
+     "what": "Installs and looks after AI assistants for owners",
+     "serves": [
+      "Small business"
+     ],
+     "city": "Ambler",
+     "url": "https://evolvelocalai.com",
+     "verified": true,
+     "tasks": [
+      "custom",
+      "training"
+     ],
+     "proof": [],
+     "price": "",
+     "logo": "",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "verified_on": "2026-10-20"
+    },
+    {
+     "area": "Philadelphia",
+     "business": "Franklin AI Consulting",
+     "person": "",
+     "what": "AI strategy and setup",
+     "serves": [],
+     "city": "Philadelphia",
+     "url": "https://franklinaiconsulting.com",
+     "verified": false,
+     "tasks": [
+      "strategy",
+      "custom"
+     ],
+     "proof": [],
+     "price": "",
+     "logo": "",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "Philadelphia",
+     "business": "Chestnut Automation",
+     "person": "Michael",
+     "what": "AI and workflow automation for service firms",
+     "serves": [
+      "Small business"
+     ],
+     "city": "West Chester",
+     "url": "https://chestnutautomation.com",
+     "verified": false,
+     "tasks": [
+      "custom",
+      "docs"
+     ],
+     "proof": [],
+     "price": "",
+     "logo": "chestnut-automation.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "Philadelphia",
+     "business": "ZippQuick",
+     "person": "Noah Zippittelli",
+     "what": "Automates lead capture, scheduling and reports",
+     "serves": [
+      "Home services"
+     ],
+     "city": "Exton",
+     "url": "https://zippquick.ai",
+     "verified": false,
+     "tasks": [
+      "leads",
+      "docs"
+     ],
+     "proof": [],
+     "price": "",
+     "logo": "",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "Philadelphia",
+     "business": "MainLaine Labs",
+     "person": "Michele",
+     "what": "Workflow integration, AI-powered applications and strategy",
+     "serves": [
+      "Small business"
+     ],
+     "city": "Wayne",
+     "url": "https://mainlainelabs.com",
+     "verified": true,
+     "tasks": [
+      "custom"
+     ],
+     "proof": [],
+     "price": "",
+     "logo": "mainlaine-labs.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "verified_on": "2026-10-20"
+    },
+    {
+     "area": "Philadelphia",
+     "business": "BerwynAI",
+     "person": "Douglas Calobrisi and Alyssa Mazziotta",
+     "what": "Sets up AI tools, automations and agents",
+     "serves": [
+      "Healthcare",
+      "Law firms",
+      "Home services"
+     ],
+     "city": "Berwyn",
+     "url": "https://berwynai.com",
+     "verified": false,
+     "tasks": [
+      "custom",
+      "training"
+     ],
+     "proof": [],
+     "price": "",
+     "logo": "",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "Philadelphia",
+     "business": "NineTwoOne Solutions",
+     "person": "Mehul Patel",
+     "what": "CRM and AI automation",
+     "serves": [
+      "Small business"
+     ],
+     "city": "Warrington",
+     "url": "https://ninetwoonesolutions.com",
+     "verified": false,
+     "tasks": [
+      "leads",
+      "custom",
+      "strategy"
+     ],
+     "proof": [],
+     "price": "",
+     "logo": "ninetwoone-solutions.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "Philadelphia",
+     "business": "Justin Mabee",
+     "person": "Justin Mabee",
+     "what": "AI help, training and workflow building",
+     "serves": [
+      "Small business",
+      "Enterprise",
+      "Therapists and counseling",
+      "Nonprofits and advocacy",
+      "Healthcare",
+      "Professional services",
+      "Solo entrepreneurs",
+      "Creative studios",
+      "Higher education"
+     ],
+     "city": "Philadelphia",
+     "url": "https://justinmabee.com",
+     "verified": true,
+     "tasks": [
+      "training",
+      "custom"
+     ],
+     "proof": [],
+     "price": "",
+     "logo": "justin-mabee.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07",
+     "verified_on": "2026-10-20"
+    }
+   ]
+  },
+  {
+   "slug": "austin",
+   "name": "Austin",
+   "areas": [
+    "Austin"
+   ],
+   "checked": "2026-12-07",
+   "listings": [
+    {
+     "area": "Austin",
+     "business": "Horizon",
+     "person": "Garrett Garcia",
+     "what": "Automation small businesses run every day",
+     "serves": [
+      "Law firms",
+      "Restaurants",
+      "Construction"
+     ],
+     "city": "Austin",
+     "url": "https://horizonworks.ai",
+     "verified": false,
+     "tasks": [
+      "custom",
+      "docs"
+     ],
+     "proof": [],
+     "price": "",
+     "logo": "horizon.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "Austin",
+     "business": "CF Solutions",
+     "person": "Christina Friloux",
+     "what": "AI for scheduling, invoices and follow-ups",
+     "serves": [
+      "Small business"
+     ],
+     "city": "Austin",
+     "url": "https://c-f-solutions.com",
+     "verified": false,
+     "tasks": [
+      "docs",
+      "leads"
+     ],
+     "proof": [],
+     "price": "",
+     "logo": "",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "Austin",
+     "business": "M41 Strategies",
+     "person": "Mike Michaels",
+     "what": "Finds where AI really saves time or money",
+     "serves": [
+      "Law firms"
+     ],
+     "city": "Austin",
+     "url": "https://m41strategies.com",
+     "verified": false,
+     "tasks": [
+      "strategy"
+     ],
+     "proof": [],
+     "price": "",
+     "logo": "m41-strategies.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "Austin",
+     "business": "Summit Oak AI",
+     "person": "Micah Burgess",
+     "what": "Websites plus the automation behind them",
+     "serves": [
+      "Healthcare",
+      "Real estate",
+      "Home services"
+     ],
+     "city": "Austin",
+     "url": "https://summitoakai.com",
+     "verified": false,
+     "tasks": [
+      "custom",
+      "leads"
+     ],
+     "proof": [],
+     "price": "",
+     "logo": "summit-oak-ai.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "Austin",
+     "business": "tekRESCUE AI",
+     "person": "Randy Bryan",
+     "what": "Shows where AI helps and where it is risky",
+     "serves": [
+      "Real estate",
+      "Home services",
+      "Construction"
+     ],
+     "city": "San Marcos",
+     "url": "https://tekrescue.ai",
+     "verified": false,
+     "tasks": [
+      "strategy",
+      "training"
+     ],
+     "proof": [],
+     "price": "",
+     "logo": "tekrescue-ai.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "Austin",
+     "business": "AI Innovation Partners",
+     "person": "Michael Paule",
+     "what": "AI receptionist first, then the rest",
+     "serves": [
+      "Home services"
+     ],
+     "city": "Austin",
+     "url": "https://aiinnovationpartners.com",
+     "verified": false,
+     "tasks": [
+      "calls",
+      "custom"
+     ],
+     "proof": [],
+     "price": "",
+     "logo": "ai-innovation-partners.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "Austin",
+     "business": "Austin Automation",
+     "person": "Isaac",
+     "what": "Automations so leads and updates stop slipping",
+     "serves": [
+      "Small business"
+     ],
+     "city": "Austin",
+     "url": "https://austinautomation.ai",
+     "verified": false,
+     "tasks": [
+      "leads",
+      "docs"
+     ],
+     "proof": [],
+     "price": "",
+     "logo": "",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "Austin",
+     "business": "Use AI ATX",
+     "person": "",
+     "what": "Custom AI for repetitive tasks",
+     "serves": [],
+     "city": "Austin",
+     "url": "https://useaiatx.com",
+     "verified": false,
+     "tasks": [
+      "custom"
+     ],
+     "proof": [],
+     "price": "",
+     "logo": "use-ai-atx.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    },
+    {
+     "area": "Austin",
+     "business": "Austin AI Guy",
+     "person": "",
+     "what": "Audits, builds and runs AI for your business",
+     "serves": [
+      "Healthcare",
+      "Law firms",
+      "Accounting"
+     ],
+     "city": "Austin",
+     "url": "https://austinaiguy.com",
+     "verified": false,
+     "tasks": [
+      "strategy",
+      "custom"
+     ],
+     "proof": [],
+     "price": "",
+     "logo": "austin-ai-guy.png",
+     "strikes": 0,
+     "last_ok": "2026-12-07"
+    }
+   ]
+  }
+ ]
+}

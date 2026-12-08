@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aiconsultants.withmagic.ai/sitemap.xml

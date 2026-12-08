@@ -1,0 +1,40 @@
+/* THEME 1 — Forest & Gold
+   Light page, no dark header slab. Deep forest ink on warm ivory,
+   a single bronze-gold accent line. Fraunces serif headline. */
+
+@font-face{font-family:Fraunces;src:url(/fonts/fraunces-latin-900-normal.woff2) format("woff2");font-weight:900;font-display:swap}
+@font-face{font-family:Inter;src:url(/fonts/inter-latin.woff2) format("woff2");font-weight:100 900;font-display:swap}
+
+:root{--bg:#F7F4EB;--ink:#1C3326;--mut:#5B6A5A;--acc:#7A5A12;--rule:#E1DAC2}
+
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif}
+
+header{background:transparent;color:var(--ink);margin:0;padding:20px 0 16px;border-bottom:2px solid var(--acc);border-radius:0}
+header h1{font:900 30px/1.08 Fraunces,Georgia,serif;color:var(--ink);text-transform:none;letter-spacing:-.01em}
+header .meta,header .lede{color:var(--mut)}
+header .crumb a{color:var(--acc)}
+@media(min-width:640px){header{padding:28px 0 20px}header h1{font-size:40px}}
+
+.chip{background:#fff;border-color:var(--rule);color:var(--ink)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+
+details{background:#fff;border:1px solid var(--rule);border-radius:14px;box-shadow:0 1px 2px rgba(28,51,38,.06)}
+details[open]{border-color:var(--acc)}
+
+.lg{background:#fff;border-color:var(--rule)}
+.lg-t{background:var(--ink);color:#E3BD6B;font:900 18px Fraunces,Georgia,serif}
+
+.nl .b,.b{color:var(--ink)}
+.mid .d,.d{color:var(--mut)}
+
+.pill{background:#EEE8D6;color:var(--ink)}
+.pill-p{background:#E1EEDC;color:#1C3326}
+.pill-price{background:var(--ink);color:#fff}
+.np{color:var(--acc)}
+.np-ask{color:var(--mut)}
+.town{color:var(--acc)}
+
+.visit{background:var(--ink);color:#E3BD6B;border-radius:10px}
+
+.guide-link a{background:#fff;border-color:var(--rule);color:var(--ink)}
+footer b,footer a{color:var(--ink)}

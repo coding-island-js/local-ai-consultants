@@ -1,0 +1,12 @@
+research/
+qa/
+shots/
+drafts/
+.dev.vars
+.env*
+*.csv
+!data/*.csv
+wrangler.toml
+__pycache__/
+.wrangler/
+node_modules/
