@@ -1,3 +1,6 @@
+import { neon } from '@neondatabase/serverless';
+import { renderBlogList, renderBlogPost, mergeSitemap, mergeLlms, computeRunway, SITE } from './blog.js';
+
 const json = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { 'content-type': 'application/json' } });
 const clip = (v, n) => String(v ?? '').trim().slice(0, n);
 const CONSULTANT = ['name', 'business', 'email', 'website', 'city', 'serves', 'what', 'proof'];
@@ -9,6 +12,103 @@ async function notify(env, text) {
     method: 'POST', headers: { 'content-type': 'application/json' },
     body: JSON.stringify({ chat_id: env.TELEGRAM_CHAT_ID, text, disable_web_page_preview: true }),
   }).catch(() => {});
+}
+
+// --- Blog drip (Neon Free, NOT D1 — see blog_schema.sql for why) -----------------
+// env.DATABASE_URL is a Worker SECRET (never a wrangler.toml binding, never committed).
+// Every function here degrades gracefully when it is unset or the query fails: the
+// site must keep working even if the blog database is down or not yet provisioned.
+
+// Public by design (the file IS the key, published at the site root) — see
+// AutomationTools/indexnow.js and public/1e9ae93aba622d62e1f8eb92d7eadccb.txt.
+const INDEXNOW_KEY = '1e9ae93aba622d62e1f8eb92d7eadccb';
+const INDEXNOW_HOST = 'aiconsultants.withmagic.ai';
+const INDEXNOW_KEY_LOCATION = `${SITE}/${INDEXNOW_KEY}.txt`;
+
+async function submitIndexNow(env, urls) {
+  if (!urls.length) return;
+  try {
+    await fetch('https://api.indexnow.org/indexnow', {
+      method: 'POST', headers: { 'content-type': 'application/json; charset=utf-8' },
+      body: JSON.stringify({ host: INDEXNOW_HOST, key: INDEXNOW_KEY, keyLocation: INDEXNOW_KEY_LOCATION, urlList: urls }),
+    });
+  } catch { /* IndexNow being down must never block publishing */ }
+}
+
+/** Every published, due post (publish_at already passed), newest first. [] on any failure. */
+async function publishedPosts(env, limit = 500) {
+  if (!env.DATABASE_URL) return [];
+  try {
+    const sql = neon(env.DATABASE_URL);
+    return await sql`SELECT slug, title, meta_description, publish_at, updated_at FROM posts
+      WHERE status = 'published' AND publish_at <= now() ORDER BY publish_at DESC LIMIT ${limit}`;
+  } catch { return []; }
+}
+
+/** One post by slug, whatever its status — the route decides whether to show or 404 it. */
+async function findPost(env, slug) {
+  if (!env.DATABASE_URL) return null;
+  try {
+    const sql = neon(env.DATABASE_URL);
+    const rows = await sql`SELECT * FROM posts WHERE slug = ${slug} LIMIT 1`;
+    return rows[0] || null;
+  } catch { return null; }
+}
+
+async function blogList(req, env) {
+  const posts = await publishedPosts(env);
+  return new Response(renderBlogList(posts), { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=300' } });
+}
+
+async function blogPostPage(env, slug) {
+  const post = await findPost(env, slug);
+  if (!post || post.status === 'draft' || new Date(post.publish_at) > new Date()) return new Response('Not found', { status: 404 });
+  return new Response(renderBlogPost(post), { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=300' } });
+}
+
+async function sitemapWithBlog(req, env) {
+  const base = await env.ASSETS.fetch(new Request(new URL('/sitemap.xml', req.url), req));
+  const xml = await base.text();
+  const posts = await publishedPosts(env);
+  return new Response(mergeSitemap(xml, posts), { headers: { 'content-type': 'application/xml; charset=utf-8', 'cache-control': 'public, max-age=300' } });
+}
+
+async function llmsWithBlog(req, env) {
+  const base = await env.ASSETS.fetch(new Request(new URL('/llms.txt', req.url), req));
+  const txt = await base.text();
+  const posts = await publishedPosts(env);
+  return new Response(mergeLlms(txt, posts), { headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'public, max-age=300' } });
+}
+
+async function blogRunway(env) {
+  if (!env.DATABASE_URL) return { scheduledCount: 0, daysRemaining: 0, level: 'unconfigured', message: 'DATABASE_URL is not set yet.' };
+  try {
+    const sql = neon(env.DATABASE_URL);
+    const rows = await sql`SELECT count(*)::int AS count, max(publish_at) AS maxpub FROM posts WHERE status = 'scheduled'`;
+    const r = rows[0] || {};
+    return computeRunway(r.count, r.maxpub);
+  } catch (e) {
+    return { scheduledCount: 0, daysRemaining: 0, level: 'error', message: `runway query failed: ${String(e).slice(0, 200)}` };
+  }
+}
+
+/** Daily cron: flip due "scheduled" posts to "published", ping IndexNow, warn on low runway. */
+async function runDailyCron(env) {
+  if (!env.DATABASE_URL) { await notify(env, 'AI Consultants blog cron ran, but DATABASE_URL is not set — nothing to do yet.'); return; }
+  try {
+    const sql = neon(env.DATABASE_URL);
+    const due = await sql`SELECT slug FROM posts WHERE status = 'scheduled' AND publish_at <= now()`;
+    if (due.length) {
+      await sql`UPDATE posts SET status = 'published', updated_at = now() WHERE status = 'scheduled' AND publish_at <= now()`;
+      const urls = due.map((d) => `${SITE}/blog/${d.slug}/`);
+      await submitIndexNow(env, urls);
+      await notify(env, `AI Consultants blog: published ${due.length} post(s) today — ${due.map((d) => d.slug).join(', ')}. Submitted to IndexNow.`);
+    }
+    const runway = await blogRunway(env);
+    if (runway.message && runway.level !== 'unconfigured') await notify(env, runway.message);
+  } catch (e) {
+    await notify(env, `AI Consultants blog cron failed: ${String(e).slice(0, 300)}`);
+  }
 }
 
 
@@ -151,7 +251,21 @@ ${table('Came from (website)', refs, ['ref', 'n'])}
 ${table('Came from (link tag)', srcs, ['src', 'n'])}`;
       return new Response(page, { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store', 'set-cookie': 'nocount=1; Path=/; Max-Age=315360000; Secure; SameSite=Lax' } });
     }
+    if (url.pathname === '/api/blog-runway') {
+      if (!env.STATS_KEY || url.searchParams.get('key') !== env.STATS_KEY) return new Response('Not found', { status: 404 });
+      return json(await blogRunway(env));
+    }
     if (url.pathname.startsWith('/api/')) return json({ ok: false }, 404);
+    if (url.pathname === '/sitemap.xml') return sitemapWithBlog(req, env);
+    if (url.pathname === '/llms.txt') return llmsWithBlog(req, env);
+    if (url.pathname === '/blog/' || url.pathname === '/blog') return blogList(req, env);
+    const slugMatch = url.pathname.match(/^\/blog\/([a-z0-9-]+)\/?$/);
+    if (slugMatch) return blogPostPage(env, slugMatch[1]);
     return env.ASSETS.fetch(req);
+  },
+
+  // Cron trigger (wrangler.toml [triggers]): daily, publishes due posts and warns on low runway.
+  async scheduled(event, env, ctx) {
+    ctx.waitUntil(runDailyCron(env));
   },
 };
