@@ -6,7 +6,7 @@
    "areas": [
     "Los Angeles"
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "listings": [
     {
      "area": "Los Angeles",
@@ -35,7 +35,7 @@
      ],
      "logo": "ai-edge-consulting.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "proof_src": "https://aiedgeconsult.com/about"
     },
     {
@@ -61,7 +61,7 @@
      ],
      "logo": "breakwater-digital.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "Los Angeles",
@@ -90,7 +90,7 @@
      ],
      "logo": "roving-leads.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "Los Angeles",
@@ -120,7 +120,7 @@
      ],
      "logo": "blumberg-lane.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "proof_src": "https://blumberglane.com/services/ai-consulting"
     },
     {
@@ -148,7 +148,7 @@
      ],
      "logo": "bushe.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "proof_src": "https://bushe.co/portfolio/"
     },
     {
@@ -183,7 +183,7 @@
      ],
      "logo": "heed-ai-solutions.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "proof_src": "https://heedaisolutions.com/examples.html"
     },
     {
@@ -210,7 +210,7 @@
      ],
      "logo": "pasadena-ai-lady.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "Los Angeles",
@@ -236,7 +236,7 @@
      ],
      "logo": "strategence-ai.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     }
    ]
   },
@@ -246,7 +246,7 @@
    "areas": [
     "Orange County"
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "listings": [
     {
      "area": "Orange County",
@@ -273,7 +273,7 @@
      "hidden": false,
      "verified_on": "2026-10-22",
      "confirmed_by": "email from Phillip Hollowell, 2026-10-22",
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "Orange County",
@@ -299,7 +299,7 @@
      ],
      "logo": "",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "Orange County",
@@ -329,7 +329,7 @@
      ],
      "logo": "safelab-ai-engineering.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "proof_src": "https://safelab.dev/insights"
     },
     {
@@ -361,7 +361,7 @@
      ],
      "logo": "cognitostream-ai.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "proof_src": "https://cognitostream.ai/support-plans"
     },
     {
@@ -390,7 +390,7 @@
      ],
      "logo": "",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "proof_src": "https://swavve.com/services"
     },
     {
@@ -421,7 +421,7 @@
      ],
      "logo": "",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "Orange County",
@@ -451,7 +451,7 @@
      ],
      "logo": "stack-consulting-ai.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "proof_src": "https://stackconsultingai.com"
     },
     {
@@ -485,7 +485,7 @@
      ],
      "logo": "built-to-spec-ai.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "proof_src": "https://builttospec.ai/case-studies",
      "verified_on": "2026-10-19"
     },
@@ -515,7 +515,7 @@
      ],
      "logo": "ez-tek-solutions.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "Orange County",
@@ -545,7 +545,7 @@
      ],
      "logo": "dorian-media-group.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "proof_src": "https://dorianmediagroup.com"
     },
     {
@@ -579,7 +579,7 @@
      ],
      "logo": "ocimagine.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "proof_src": "https://ocimagine.com/services/ai"
     },
     {
@@ -603,7 +603,7 @@
      ],
      "logo": "preferred-ai-partners.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     }
    ]
   },
@@ -613,7 +613,7 @@
    "areas": [
     "Miami"
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "listings": [
     {
      "area": "Miami",
@@ -643,7 +643,7 @@
      ],
      "logo": "elor-consulting.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "proof_src": "https://eloreconsulting.com/ai-consulting-services/"
     },
     {
@@ -672,7 +672,7 @@
      ],
      "logo": "skip-busywork.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "Miami",
@@ -702,7 +702,7 @@
      ],
      "logo": "mi-assist-ai.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "proof_src": "https://miassist.ai/reviews"
     },
     {
@@ -730,7 +730,7 @@
      ],
      "logo": "",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "proof_src": "https://miamicyber.tech/ai-consulting/"
     },
     {
@@ -746,7 +746,7 @@
      "url": "https://ramaiautomations.com",
      "verified": false,
      "proof": [],
-     "price": "$297 a month",
+     "price": "$1,500 setup, $750 a month",
      "tasks": [
       "calls",
       "leads",
@@ -758,7 +758,7 @@
      ],
      "logo": "",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "Miami",
@@ -785,7 +785,7 @@
      ],
      "logo": "digismart.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "Miami",
@@ -810,7 +810,7 @@
      ],
      "logo": "authority-ai.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "proof_src": "https://authorityai.ai"
     },
     {
@@ -837,7 +837,7 @@
      ],
      "logo": "align-innovate.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "Miami",
@@ -867,7 +867,7 @@
      ],
      "logo": "1mpact-technology-consulting.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "proof_src": "https://1mpact-tc.com/why-choose-us"
     },
     {
@@ -893,7 +893,7 @@
      ],
      "logo": "pisano-designer.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "Miami",
@@ -923,7 +923,7 @@
      ],
      "logo": "ai-powered-consulting.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "proof_src": "https://aipoweredconsulting.ai/success-stories/case-studies"
     },
     {
@@ -954,7 +954,7 @@
      ],
      "logo": "geek-at-your-spot.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "lid_name": "Geek At Your Spot"
     }
    ]
@@ -965,7 +965,7 @@
    "areas": [
     "Dallas-Fort Worth"
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "listings": [
     {
      "area": "Dallas-Fort Worth",
@@ -992,7 +992,7 @@
      ],
      "logo": "cowtown-us-ai-foundry.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "Dallas-Fort Worth",
@@ -1021,7 +1021,7 @@
      ],
      "logo": "revenue-with-ai.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "Dallas-Fort Worth",
@@ -1050,7 +1050,7 @@
      ],
      "logo": "dfw-ai.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "proof_src": "https://dfwai.com/builds"
     },
     {
@@ -1078,7 +1078,7 @@
      ],
      "logo": "celestetek.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "proof_src": "https://www.celestetek.com/services/ai-automation"
     },
     {
@@ -1109,7 +1109,7 @@
      ],
      "logo": "dallas-ai-company.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "verified_on": "2026-10-18"
     },
     {
@@ -1141,7 +1141,7 @@
      ],
      "logo": "create-a-legacy.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "Dallas-Fort Worth",
@@ -1172,14 +1172,14 @@
      ],
      "logo": "cloud-33and3.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "proof_src": "https://cloud33and3.com/ai_agents_voice_chat"
     },
     {
      "area": "Dallas-Fort Worth",
      "business": "HiVergent AI",
      "person": "Nathan Brown",
-     "what": "AI phone, CRM and follow-up setup",
+     "what": "Audits and fixes how AI search tools see your business",
      "serves": [
       "Small business"
      ],
@@ -1187,7 +1187,7 @@
      "url": "https://hivergentai.com",
      "verified": false,
      "proof": [],
-     "price": "$497 a month",
+     "price": "$2,500 to $7,500 build-out, $49 audit",
      "tasks": [
       "calls",
       "leads",
@@ -1201,7 +1201,7 @@
      ],
      "logo": "hivergent-ai.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "Dallas-Fort Worth",
@@ -1226,7 +1226,7 @@
      ],
      "logo": "clarion-solutions.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "Dallas-Fort Worth",
@@ -1254,7 +1254,7 @@
      ],
      "logo": "jade-levitt-consulting.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "proof_src": "https://jadelevittconsulting.com/dallas-ai-consultant-for-founder-led-businesses"
     },
     {
@@ -1283,7 +1283,7 @@
      ],
      "logo": "ai-abundance.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "Dallas-Fort Worth",
@@ -1305,7 +1305,7 @@
      ],
      "logo": "gxb.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     }
    ]
   },
@@ -1315,7 +1315,7 @@
    "areas": [
     "San Diego"
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "listings": [
     {
      "area": "San Diego",
@@ -1342,7 +1342,7 @@
      ],
      "logo": "zonca-ai-consulting.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "proof_src": "https://zonca.dev/ai/index.html"
     },
     {
@@ -1368,7 +1368,7 @@
      ],
      "logo": "ai-upside-group.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "San Diego",
@@ -1392,7 +1392,7 @@
      ],
      "logo": "",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "San Diego",
@@ -1417,7 +1417,7 @@
      ],
      "logo": "applied-intelligence.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "verified_on": "2026-10-16"
     },
     {
@@ -1450,7 +1450,7 @@
      ],
      "logo": "industrialax.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "proof_src": "https://industrialax.com/ai-automation"
     },
     {
@@ -1476,7 +1476,7 @@
      ],
      "logo": "prometheus-ai.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "San Diego",
@@ -1505,7 +1505,7 @@
      ],
      "logo": "brock-endeavors.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "verified_on": "2026-10-18"
     },
     {
@@ -1533,7 +1533,7 @@
      ],
      "logo": "san-diego-ai-help.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "San Diego",
@@ -1558,7 +1558,7 @@
      ],
      "logo": "san-diego-ai.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "San Diego",
@@ -1587,7 +1587,7 @@
      ],
      "logo": "carlsbad-ai.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "proof_src": "https://carlsbadwebai.com/pricing"
     }
    ]
@@ -1598,7 +1598,7 @@
    "areas": [
     "Chicago"
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "listings": [
     {
      "area": "Chicago",
@@ -1629,7 +1629,7 @@
      ],
      "logo": "alphaflow-consulting.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "proof_src": "https://goalphaflow.com"
     },
     {
@@ -1660,7 +1660,7 @@
      ],
      "logo": "keystone-ai.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "verified_on": "2026-10-18"
     },
     {
@@ -1687,7 +1687,7 @@
      ],
      "logo": "nextera-consulting.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "proof_src": "https://nexteraconsult.com"
     },
     {
@@ -1705,7 +1705,7 @@
      "proof": [
       "Grout Medic: AI answered 400+ calls, booked 200 jobs"
      ],
-     "price": "$995 a month",
+     "price": "From $299 a month",
      "tasks": [
       "calls",
       "leads",
@@ -1719,7 +1719,7 @@
      ],
      "logo": "explained-consulting.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "proof_src": "https://explained.consulting/ai-team/receptionist"
     },
     {
@@ -1755,7 +1755,7 @@
      ],
      "logo": "expert-management-group.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "proof_src": "https://www.expertmanagementai.net/clients"
     },
     {
@@ -1784,7 +1784,7 @@
      ],
      "logo": "prodigyteks.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "Chicago",
@@ -1815,7 +1815,7 @@
      ],
      "logo": "dooder-digital.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "proof_src": "https://dooderdigital.com/case-studies"
     },
     {
@@ -1843,7 +1843,7 @@
      ],
      "logo": "chicago-ai.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "Chicago",
@@ -1871,7 +1871,7 @@
      ],
      "logo": "syntora.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "hidden": false
     }
    ]
@@ -1882,7 +1882,7 @@
    "areas": [
     "New York"
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "listings": [
     {
      "area": "New York",
@@ -1913,7 +1913,7 @@
      ],
      "logo": "simple4u.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "proof_src": "https://simple4u.io/projects/worldspa"
     },
     {
@@ -1947,7 +1947,7 @@
      ],
      "logo": "ai-consulting-nyc.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "New York",
@@ -1974,7 +1974,7 @@
      ],
      "logo": "",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "New York",
@@ -2005,7 +2005,7 @@
      ],
      "logo": "",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "proof_src": "https://www.inmotion-coaching.com/testimonials-1"
     },
     {
@@ -2036,7 +2036,7 @@
      ],
      "logo": "aithical-pro.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "New York",
@@ -2068,7 +2068,7 @@
      ],
      "logo": "",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "proof_src": "https://theaiguyfromli.com/case-study-art-of-epoxy"
     },
     {
@@ -2098,7 +2098,7 @@
      ],
      "logo": "",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "proof_src": "https://tzdesignstudio.com/ai-services/ai-consulting"
     },
     {
@@ -2133,7 +2133,7 @@
      ],
      "logo": "",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "proof_src": "https://logicaistudio.com/what-we-can-do.php"
     }
    ]
@@ -2144,7 +2144,7 @@
    "areas": [
     "San Francisco Bay Area"
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "listings": [
     {
      "area": "San Francisco Bay Area",
@@ -2166,7 +2166,7 @@
      ],
      "logo": "",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "San Francisco Bay Area",
@@ -2186,7 +2186,7 @@
      ],
      "logo": "",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "San Francisco Bay Area",
@@ -2207,7 +2207,7 @@
      ],
      "logo": "marin-ai-implementation-training.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "San Francisco Bay Area",
@@ -2228,7 +2228,7 @@
      ],
      "logo": "",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "San Francisco Bay Area",
@@ -2249,7 +2249,7 @@
      ],
      "logo": "kestrel.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "San Francisco Bay Area",
@@ -2268,7 +2268,7 @@
      ],
      "logo": "justin-gpt.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "San Francisco Bay Area",
@@ -2292,7 +2292,7 @@
      ],
      "logo": "nimbleops.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "San Francisco Bay Area",
@@ -2314,7 +2314,7 @@
      ],
      "logo": "dyalog-ai.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     }
    ]
   },
@@ -2324,7 +2324,7 @@
    "areas": [
     "Philadelphia"
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "listings": [
     {
      "area": "Philadelphia",
@@ -2345,7 +2345,7 @@
      "price": "",
      "logo": "spktr.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "Philadelphia",
@@ -2366,7 +2366,7 @@
      "price": "",
      "logo": "",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "verified_on": "2026-10-20"
     },
     {
@@ -2386,7 +2386,7 @@
      "price": "",
      "logo": "",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "Philadelphia",
@@ -2407,7 +2407,7 @@
      "price": "",
      "logo": "chestnut-automation.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "Philadelphia",
@@ -2428,7 +2428,7 @@
      "price": "",
      "logo": "",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "Philadelphia",
@@ -2448,7 +2448,7 @@
      "price": "",
      "logo": "mainlaine-labs.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "verified_on": "2026-10-20"
     },
     {
@@ -2472,7 +2472,7 @@
      "price": "",
      "logo": "",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "Philadelphia",
@@ -2494,7 +2494,7 @@
      "price": "",
      "logo": "ninetwoone-solutions.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "Philadelphia",
@@ -2523,7 +2523,7 @@
      "price": "",
      "logo": "justin-mabee.png",
      "strikes": 0,
-     "last_ok": "2026-12-07",
+     "last_ok": "2026-12-14",
      "verified_on": "2026-10-20"
     }
    ]
@@ -2534,7 +2534,7 @@
    "areas": [
     "Austin"
    ],
-   "checked": "2026-12-07",
+   "checked": "2026-12-14",
    "listings": [
     {
      "area": "Austin",
@@ -2557,7 +2557,7 @@
      "price": "",
      "logo": "horizon.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "Austin",
@@ -2578,7 +2578,7 @@
      "price": "",
      "logo": "",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "Austin",
@@ -2598,7 +2598,7 @@
      "price": "",
      "logo": "m41-strategies.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "Austin",
@@ -2621,7 +2621,7 @@
      "price": "",
      "logo": "summit-oak-ai.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "Austin",
@@ -2644,7 +2644,7 @@
      "price": "",
      "logo": "tekrescue-ai.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "Austin",
@@ -2665,7 +2665,7 @@
      "price": "",
      "logo": "ai-innovation-partners.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "Austin",
@@ -2686,7 +2686,7 @@
      "price": "",
      "logo": "",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     },
     {
      "area": "Austin",
@@ -2703,7 +2703,7 @@
      "proof": [],
      "price": "",
      "logo": "use-ai-atx.png",
-     "strikes": 0,
+     "strikes": 1,
      "last_ok": "2026-12-07"
     },
     {
@@ -2727,7 +2727,7 @@
      "price": "",
      "logo": "austin-ai-guy.png",
      "strikes": 0,
-     "last_ok": "2026-12-07"
+     "last_ok": "2026-12-14"
     }
    ]
   }

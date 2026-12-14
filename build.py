@@ -268,13 +268,13 @@ for c in live:
 import re as _re, statistics as _st
 def _num(s):
     m = _re.search(r"\$([\d,]+)", s); return int(m.group(1).replace(",", "")) if m else None
-SKIP = ("website", "plans from")  # not an AI service price, or a software plan
+SKIP = ("website",)  # not an AI service price. "Plans from $49 a month" counts: a real AI chatbot plan (checked 12/8)
 rows_m, rows_s, rows_b, rows_h = [], [], [], []
 city_of = {}
 for c in live:
     for x in c["listings"]:
         pr = x.get("price", ""); n = _num(pr)
-        if not pr or n is None or any(k in pr.lower() for k in SKIP) or (n < 200 and "hour" not in pr): continue
+        if not pr or n is None or any(k in pr.lower() for k in SKIP) or (n < 200 and "hour" not in pr and "month" not in pr): continue
         r = (x["business"], c["name"], c["slug"], pr, x["what"], n)
         if "setup" in pr and "month" in pr:
             mm = _re.search(r"\$([\d,]+) a month", pr); r = r[:5] + (int(mm.group(1).replace(",", "")),); rows_m.append(r)
