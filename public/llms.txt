@@ -2,16 +2,24 @@
 
 > A free list of local AI consultants, city by city. Every listing is checked against the consultant's own website. Nobody pays to be listed. Run by Raj Lakhani (raj@withmagic.ai).
 
-## Los Angeles (8 consultants, updated 2026-12-14)
+## Los Angeles (16 consultants, updated 2026-12-15)
 Page: https://aiconsultants.withmagic.ai/los-angeles/
+- AI Agency LA, Los Angeles: AI Automation and AI Consulting. https://aiagencyla.com
 - AI Edge Consulting (Michelle Runge), El Segundo: AI training and automation. Serves: small business, nonprofits. https://aiedgeconsult.com
 - Blumberg & Lane (Joseph Lane), Los Angeles: AI systems, websites and marketing. Serves: healthcare, solar. https://blumberglane.com
 - Breakwater Digital (Jon), Redondo Beach: AI automation and showing up in AI answers. https://breakwaterdigital.co
 - Bushe (Patrick Bushe), Los Angeles: Automations for leads, inboxes and documents. https://bushe.co
 - Heed AI Solutions (Michael Bowers), Woodland Hills: AI consulting for 25 to 250 person firms. Serves: healthcare, food distribution, construction. https://heedaisolutions.com
+- Kush AI Automation, Los Angeles: The Blueprint and The Desk. Serves: small business. https://kushautomation.com
+- Magnitude Studio, Los Angeles: Website Design & Development and App Development. https://labsmagnitudestudio.com
+- Midas Technology Operations, Los Angeles: Technology Strategy and AI Solutions. Serves: small business. https://midastechops.com
+- Neonotics, Los Angeles: Email triage and Document Processing. Serves: small business. https://neonotics.com
+- nicwerks, Los Angeles: Managed IT and cybersecurity. https://nicwerks.com
+- OptinAmpOut, Los Angeles: AI Automation and Custom Software Development. https://optinampout.com
 - Pasadena AI Lady, Pasadena: AI workflows for small businesses. Serves: small business. https://pasadenaailady.com
 - Roving Leads (Dave), Redondo Beach: AI setup and training for small shops. Serves: real estate, fitness, home services. https://rovingleads.com
 - Strategence AI (Derek Weaver), Los Angeles: AI strategy and automation. Serves: small business. https://www.strategenceai.com
+- We Solve Problems, Los Angeles: Managed IT and Proactive IT. Serves: mid-size companies. https://wesolve.tech
 
 ## Orange County (12 consultants, updated 2026-12-14)
 Page: https://aiconsultants.withmagic.ai/orange-county/
@@ -28,17 +36,26 @@ Page: https://aiconsultants.withmagic.ai/orange-county/
 - Stack Consulting AI (Chad McCluskey), San Clemente: AI phone agents, chatbots and CRM setup. Serves: restaurants, retail, small business. https://stackconsultingai.com
 - Swavve (Tristan Palmer), Orange County: Links your website, booking and CRM. Serves: small business. https://swavve.com
 
-## San Diego (10 consultants, updated 2026-12-14)
+## San Diego (19 consultants, updated 2026-12-15)
 Page: https://aiconsultants.withmagic.ai/san-diego/
 - AI Upside Group (Kenneth Tolcou), San Diego: AI audits, automation and training. Serves: small business. https://aiupsidegroup.com
 - Applied Intelligence (Colby Whitted), San Diego: AI strategy sessions and automation builds. https://appliedintelligencesystems.com
 - Brock Endeavors (Cameron Brock), San Diego: Uses AI to fix real business problems. Serves: law firms, restaurants, construction. https://brockendeavors.com
 - Carlsbad AI (Larkin Kenney), Carlsbad: Automation to cut admin time. Serves: small business. https://carlsbadwebai.com
+- Corinth Systems, San Diego: AI Phone Agent and AI Lead Engine. https://corinthsys.com
+- ESR Solutions, San Diego: AI Agents & Automation and AI Strategy & Training. Serves: small business. https://esrsolutions.net
+- Gray Sand Technology, San Diego: Websites and AI for your team. Serves: small business. https://graysandtech.com
 - IndustrialAX, San Diego: Custom AI agents and process automation. Serves: healthcare, law firms, real estate. https://industrialax.com
+- LSG AI Consulting, San Diego: AI automation and AI consulting. Serves: small business. https://lsgaiconsulting.com
+- MDI Labs, San Diego: Security & recovery and Webflow & WordPress engineering. Serves: small business. https://mdi.io
 - Prometheus AI (Eddie Revollo), San Diego: Operations reviews and AI automation. https://promx.ai
 - San Diego AI (James Schlauch), San Diego: AI consulting and setup, problem first. https://san-diego-ai.com
 - San Diego AI Consultant (Sean Goss), San Diego: Checks whether AI is worth it for you. Serves: small business. https://sandiegoaiconsultant.com
 - San Diego AI Help, San Diego: AI that answers leads and books appointments. Serves: healthcare, real estate, home services. https://sandiegoai.help
+- SD AI Pros, San Diego: Review Engine and No-Show Killer. Serves: small business. https://sdaipros.com
+- SersweAI, San Diego: Lead response and follow-up sequences. https://sersweai.com
+- Sun AI Consulting, San Diego: AI Readiness Assessment and Custom AI Automation. Serves: small business. https://sunaiconsulting.com
+- WOM.AI, San Diego: AI Consulting and AI Receptionist and Booking. Serves: small business. https://womai.org
 - Zonca AI Consulting (Andrea Zonca), San Diego: AI automation setup for small businesses. Serves: small business. https://zonca.dev
 
 ## San Francisco Bay Area (8 consultants, updated 2026-12-14)
@@ -63,32 +80,50 @@ Page: https://aiconsultants.withmagic.ai/new-york/
 - The AI Guy From LI (Matt Malley), Wantagh: Showing up in AI answers, plus automatic follow-up. Serves: home services. https://theaiguyfromli.com
 - TZDesignstudio (Patrick Trzcienski), Levittown: Custom AI dashboards with no monthly software fees. Serves: healthcare, construction. https://tzdesignstudio.com
 
-## Chicago (9 consultants, updated 2026-12-14)
+## Chicago (17 consultants, updated 2026-12-15)
 Page: https://aiconsultants.withmagic.ai/chicago/
 - AlphaFlow Consulting (Neeraj Chemburkar), Chicago: Builds custom AI agents and workflow automation. Serves: law firms, real estate, accounting. https://goalphaflow.com
+- Automates Local, Chicago: AI & workflow automation and Web design & development. https://automateslocal.com
 - Chicago AI, Chicago: Low-cost AI chatbots and automation. Serves: e-commerce. https://chicagoai.io
+- Chicago AI Consulting, Chicago: AI Strategy Consulting and Machine Learning Development. https://chicagoaiconsulting.com
 - Dooder Digital (Peter Schliesmann), Park Ridge: AI advice, data setup and automation. Serves: healthcare, law firms, finance. https://dooderdigital.com
 - Expert Management Group, Schaumburg: AI agents, chatbots and dashboards. Serves: healthcare, accounting, retail. https://expertmanagementai.net
 - Explained Consulting (Naveen Aggarwal), Naperville: AI receptionists, custom chatbots and automation. Serves: home services, professional services. https://explained.consulting
+- GO Technology Group, Chicago: Managed IT Services and IT Support. https://gochicagoit.com
 - Keystone AI (David Lai), Chicago: AI helpers that keep an eye on your data. Serves: construction, manufacturing. https://keystoneai.io
+- LaunchPad Lab, Chicago: AI software development and AI automation. Serves: mid-size companies. https://launchpadlab.com
+- LegalDisco, Chicago: AI consulting and Hands-on training. https://legaldisco.com
 - Nextera Consulting (Noah Dolinko), Chicago: AI workflow automation. https://nexteraconsult.com
+- Plego, Chicago: AI Consulting and AI Agent Development. https://plego.com
 - ProdigyTeks (Paco Lebron), Chicago: AI consulting plus IT support. Serves: law firms, real estate, construction. https://prodigyteks.com
+- Rev-Nova.AI, Chicago: AI Phone System and AI Chatbot. Serves: small business. https://rev-nova.ai
+- Running Start Digital, Chicago: AI Solutions and AI Business Integration. https://runningstart.digital
 - Syntora (Parker Gawne), Chicago: Custom AI agents and automation. Serves: healthcare, law firms, accounting. https://syntora.io
 
-## Dallas-Fort Worth (12 consultants, updated 2026-12-14)
+## Dallas-Fort Worth (22 consultants, updated 2026-12-15)
 Page: https://aiconsultants.withmagic.ai/dallas/
 - AI Abundance (Ken Hamilton), Grapevine: AI phone agents and custom software. Serves: small business. https://ai-abundance.com
+- Bessemer Legacy, Dallas: Operational Process Transformation and Revenue Operations & CRM Architecture. https://bessemerlegacy.com
+- Bonelli Systems, Dallas: Applied AI Engineering and Model Evaluation. https://bonellisystems.com
 - CelesteTek (Victor Reyes), Dallas: Automation with Microsoft AI tools. Serves: small business. https://www.celestetek.com/services/ai-automation
 - Clarion Solutions (Stan W.), McKinney: Builds AI lead follow-up and custom CRMs. Serves: small business. https://www.clarionsol.com/ai-services
 - Cloud 33and3 (Russell Ware), Prosper: Builds AI follow-up, booking and reminder systems. Serves: real estate, home services, construction. https://cloud33and3.com
+- Cloudavize, Dallas: Managed IT Services and IT Support. https://cloudavize.com
 - Cowtown US AI Foundry (Avik), Fort Worth: Builds custom AI tools for local businesses. Serves: real estate, manufacturing, logistics. https://www.cowtown.us
 - Create A Legacy (Shawn Mahdavi), Plano: Builds CRM, AI agents and marketing automation. Serves: healthcare, real estate, home services. https://www.createalegacy.co
+- Dallas AI Automation, Dallas: AI agents & autonomous workflows and Customer support — chat & voice. https://dallasai.io
 - Dallas AI Company (Jason Baird), DFW: Builds practical AI systems for local businesses. Serves: restaurants, small business. https://dallasaicompany.com
+- DFW AgentOps, Dallas: AI Audit and Growth System. Serves: small business. https://dfwagentops.com
 - DFW AI (Brad Williams), DFW: Builds AI systems for business owners. Serves: law firms, home services, manufacturing. https://dfwai.com
 - GXB (Christian Genco and Ricky Bureau), Dallas: Custom AI systems, paid on results. https://gxb.vc
 - HiVergent AI (Nathan Brown), Fairview: Audits and fixes how AI search tools see your business. Serves: small business. https://hivergentai.com
+- Intras Cloud Services, Dallas: AI-first Managed & Enterprise IT Services, Delivered Globally. https://intrascloudservices.com
+- ITECS, Dallas: Managed IT Services and IT Support. https://itecsonline.com
 - Jade Levitt Consulting (Jade Levitt), Dallas: AI automation strategy for founder-led businesses. Serves: healthcare, small business. https://jadelevittconsulting.com/dallas-ai-consultant-for-founder-led-businesses
 - Revenue With AI (Jason Wall), Dallas: Automated follow-ups so fewer sales slip. Serves: dental, healthcare, real estate. https://revenuewithai.com
+- The Dallas AI, Dallas: Websites and AI automation. Serves: small business. https://thedallasai.com
+- Triv Consulting, Dallas–Fort Worth: Private AI & LLM consulting and Chat with your documents. Serves: enterprise. https://trivconsulting.com
+- Visory AI Consulting, Dallas: Visory FrontDesk and Visory Outreach. https://visoryaiconsulting.com
 
 ## Austin (9 consultants, updated 2026-12-14)
 Page: https://aiconsultants.withmagic.ai/austin/
@@ -102,10 +137,15 @@ Page: https://aiconsultants.withmagic.ai/austin/
 - tekRESCUE AI (Randy Bryan), San Marcos: Shows where AI helps and where it is risky. Serves: real estate, home services, construction. https://tekrescue.ai
 - Use AI ATX, Austin: Custom AI for repetitive tasks. https://useaiatx.com
 
-## Miami (12 consultants, updated 2026-12-14)
+## Miami (21 consultants, updated 2026-12-15)
 Page: https://aiconsultants.withmagic.ai/miami/
 - 1mpact Technology Consulting (Rose Fasanelli and Vanessa Ballarte), Davie: AI strategy and automation. Serves: real estate, home services, construction. https://1mpact-tc.com
+- Act Bold, Miami: SEO and AEO. https://actbold.com
+- AI Consulting Miami, Miami: AI Strategy & Readiness and AI Chatbots & Virtual Agents. https://aiconsultingmiami.com
+- AI Consulting Services Pro, Miami: AI Readiness Assessment and AI Implementation & Automation. https://aicspro.com
+- AI Smart Solutions, Miami: AI Workflow Automation and Custom Chatbots & Assistants. https://aismartsolutionsfl.com
 - AI-Powered Consulting (Matt Almassian), Palm Beach Gardens: Changes how you work so AI helps. Serves: finance, professional services. https://aipoweredconsulting.ai
+- AJ Digital, Miami: Podcast Production and AI Consulting. https://weareajdigital.com
 - Align & Innovate (Chris Baker), Fort Lauderdale: Part-time AI strategy for founders and nonprofits. Serves: nonprofits. https://aligninnovate.com
 - Authority AI (Juan Ortega and Allen Levin), Fort Lauderdale: AI automation and marketing. Serves: healthcare, law firms, construction. https://authorityai.ai
 - Digismart, Miami: Automates calls, texts and review replies. Serves: nonprofits, small business. https://digismart.io
@@ -113,8 +153,12 @@ Page: https://aiconsultants.withmagic.ai/miami/
 - Geek @ Your Spot, Delray Beach: AI built into the tools you already use. Serves: accounting, small business, marketing. https://geekatyourspot.com
 - Mi Assist AI (Fahim B. Shad), Miami: AI assistants for daily tasks. Serves: healthcare, real estate, home services. https://miassist.ai
 - Miami Cyber (Matt), Miami: AI consulting and cybersecurity. Serves: small business. https://miamicyber.tech
+- Miami Web HQ, Miami: Web Design and SEO. Serves: small business. https://miamiwebhq.com
+- MUVES, Miami: AI agents & assistants and Automation & workflows. Serves: small business. https://muves.studio
+- OTR Digital, Miami: AI consulting and Custom AI agents. https://otrdigital.ai
 - Pisano Designer (Radu Pisano), Delray Beach: Sets up AI and automation for you. Serves: small business. https://pisanodesigner.com
 - RAM AI (Ramon Navarro), Cutler Bay: AI phone receptionist for your calls. Serves: law firms, home services. https://ramaiautomations.com
+- RankCore .AI, Miami: Custom CRM development and Support & ticketing. https://rankcore.ai
 - Skip Busywork (Joey Montejo), Miami: AI setup and coaching for owners. Serves: law firms, accounting, small business. https://skipbusywork.com
 
 ## Philadelphia (9 consultants, updated 2026-12-14)
@@ -128,3 +172,179 @@ Page: https://aiconsultants.withmagic.ai/philadelphia/
 - NineTwoOne Solutions (Mehul Patel), Warrington: CRM and AI automation. Serves: small business. https://ninetwoonesolutions.com
 - spktr (Alex Smith), Phoenixville: Finds the slow work and builds AI tools for it. Serves: small business. https://spktr.ai
 - ZippQuick (Noah Zippittelli), Exton: Automates lead capture, scheduling and reports. Serves: home services. https://zippquick.ai
+
+## Atlanta (17 consultants, updated 2026-12-15)
+Page: https://aiconsultants.withmagic.ai/atlanta/
+- Agentic Tech, Atlanta: AI Implementation and Automation. https://agentic-tech.us
+- Agility Automations, Atlanta: AI Automation and Custom Software. Serves: small business. https://agilityautomations.com
+- AI Visionary Consulting, Atlanta: Corporate AI Consulting and AI Agent Development. https://aivisionaryconsult.com
+- Atlanta AI, Atlanta: AI Readiness Assessment and Pilot Implementations. https://atlai.pro
+- Atlanta AI Automation, Atlanta: AI Receptionist Systems and CRM Setup and Integration. Serves: small business. https://atlantaaiautomation.com
+- Atlanta AI Lab, Atlanta: AI CRM setup and AI voice agent. https://atlantaailab.com
+- Atlas AI Consulting Group, Atlanta: AI Strategy & Roadmapping and AI Tool Implementation. https://atlasaigroup.ai
+- Business Ops Forge, Atlanta: Website development and AI & business operations. Serves: small business. https://businessopsforge.com
+- ItsMoreThanSoftware LLC, Atlanta: AI Agents and Orchestration and AI Consulting and Workflow Design. https://itsmorethansoftware.com
+- MIS Solutions, Atlanta: Managed IT and Co-Managed IT. https://mis-solutions.com
+- Nexly LLC, Atlanta: Custom AI agents and Workflow automation. https://nexlyllc.com
+- PrismBase AI, Atlanta: AI Readiness & Risk Audit and MCP Connect Sprint. Serves: mid-size companies. https://prismbase.ai
+- Rabun AI, Atlanta: Website and lead chatbots and Follow-up automation. Serves: small business. https://rabunai.com
+- RobotBoss, Atlanta: Audit and Build. https://robotboss.ai
+- royer.ai, Atlanta: AI Consulting and Workflow Automation. Serves: small business. https://royer.ai
+- SetSoar, Atlanta: Business & Process Automation and Paid Ads. https://setsoar.com
+- WSI Digital Boost, Atlanta: Fractional CMO and ai-consulting. https://wsidigitalboost.com
+
+## Houston (14 consultants, updated 2026-12-15)
+Page: https://aiconsultants.withmagic.ai/houston/
+- AI360 Network, Houston: AI Receptionist and Custom AI Agents. Serves: small business. https://ai360network.com
+- Apex Strategis, Houston: AI training for teams and leadership and ongoing AI partnership. https://apexstrategis.ai
+- Arborice, Houston: AI Automation and Integration. https://arborice.com
+- Braintek, Houston: Managed IT and Private AI for MSPs. https://braintek.com
+- CBIT, Houston: AI & automation consulting and AI phone agents. https://cbitpartners.com
+- Grand Nash Studio, Houston: After-hours AI receptionist and Missed-call text-back. Serves: small business. https://grandnashstudio.com
+- Houston AI Agency, Houston: AI receptionist & missed-call capture and Instant lead follow-up. Serves: small business. https://houstonaiagency.com
+- Lawson Group, Houston: AI Enablement / Company Brain and AI for Oil, Gas & Energy. https://lawson-consulting-group.com
+- Lucrative Automation, Houston: Lead Follow-Up and Invoice Processing. Serves: small business. https://lucrativeautomation.com
+- Maven Technology Group, Houston: Managed IT Services and Managed IT for Financial. https://maventg.com
+- North Haven AI Consulting, Houston: AI Solutions. Serves: small business. https://north-haven-consulting.com
+- Ryse Automation, Houston: AI consulting and Custom AI and workflow builds. https://ryseautomation.com
+- Shift into AI, Houston: AI Consulting and AI Training and Certification. https://shiftintoai.com
+- Zen in Tech, Houston: AI Agents & Assistants and Workflow Automation. https://zenintech.com
+
+## Kansas City (9 consultants, updated 2026-12-15)
+Page: https://aiconsultants.withmagic.ai/kansas-city/
+- 360 Automation AI, Kansas City: AI Search Optimization (AEO/GEO) and Custom AI Agents. https://360automation.ai
+- AI Consulting KC, Kansas City: AI Strategy & Consulting and AI Automation & Workflows. https://aiconsultingkc.com
+- AI Experts KC, Kansas City: AI Consulting & Strategy and AI Implementation & Integration. https://aiexpertskc.com
+- Built by Blake, Kansas City: AI workflows and Custom applications. Serves: small business. https://builtbyblake.co
+- Kansas City AI Pro, Kansas City: Strategy Sprints and hands-on AI implementations. https://kansascityaipro.com
+- KC AI Consulting, Kansas City: AI Readiness Assessment and AI Workflow Automation. https://kcaiconsulting.com
+- kovac.ai, Kansas City: AI readiness assessments and AI governance and policy. https://kovac.ai
+- Scale Edge IQ, Kansas City: Business Consulting and Business Systems Audit. Serves: small business. https://scaleedgeiq.com
+- Sharkitect Digital, Kansas City: Architecture Assessment and AI Transformation Partnership. https://sharkitectdigital.com
+
+## Tampa (9 consultants, updated 2026-12-15)
+Page: https://aiconsultants.withmagic.ai/tampa/
+- altr, Tampa: Automate repeated work and Build your systems. https://altrwork.com
+- Cayland Solutions, Tampa: AI Setup & Training and AI Workflows & Dashboards. https://cayland.com
+- Cornerstone Group, Tampa: A Clear Picture of Where You Are and Systems That Run While You Sleep. Serves: small business. https://cornerstonegroup.ai
+- Diagram Consulting, Tampa: AI automation and operational systems design. Serves: mid-size companies. https://diagramconsulting.com
+- FlowBack AI, Tampa: AI Opportunity Audit and AI Advisory. https://flowbackai.com
+- Gulfcoast Labs, Tampa Bay: AI training and personalized advisory. https://gulfcoastlabs.com
+- Keel Automation, Tampa: Operations portals and Website Development. Serves: small business. https://keelautomation.com
+- RH Labs, Tampa: AI strategy and Workflow automation. Serves: small business. https://rhlabs.ai
+- SINQ Labs, Tampa: Managed AI Agents and AI Consulting. https://sinqlabs.com
+
+## Denver (8 consultants, updated 2026-12-15)
+Page: https://aiconsultants.withmagic.ai/denver/
+- Agentic AI Solutions, Denver: Autonomous AI agents and agentic process automation. Serves: mid-size companies. https://agentic-ai-solutions.com
+- Business Network Consulting, Denver: IT Outsourcing / MSP and Project Consulting. https://bncsystems.com
+- denverai, Denver: Consulting and Implementation. https://denverai.co
+- Innovation Theory, Denver: Fractional CTO and AI consulting. Serves: small business. https://innovationtheory.com
+- Phantom Labs, Denver: AI Consulting and Custom AI implementation plan. Serves: small business. https://phantom-labs.com
+- Success Partners, Denver: Strategic consulting and Growth solutions. https://successpartners.ai
+- Summit Mind AI, Denver: AI Chatbots and Workflow Automation. https://summitmindai.com
+- Wire AI Solutions, Denver: AI consulting and The AI Audit. Serves: small business. https://wireaisolutions.com
+
+## Nashville (8 consultants, updated 2026-12-15)
+Page: https://aiconsultants.withmagic.ai/nashville/
+- AI4TN, Nashville: AI Audit and Grok Bot Setup. Serves: small business. https://ai4tn.com
+- Nashcore AI, Nashville: Website Management & Development and AI Business Consulting. Serves: small business. https://nashcoreai.com
+- Nashville AI Automations, Nashville: AI Audits and AI Automations. https://nashvilleaiautomations.com
+- Nashville Automation Company, Nashville: End-to-end automation and Custom AI agents. https://nashvilleautomation.io
+- NashvilleAI.Studio, Nashville: Operational Audit and AI Workflow Buildout. Serves: small business. https://nashvilleai.studio
+- Ray Arceneaux, Nashville: Real estate operations and brokerages and AI Systems for Brokerages and Teams. Serves: mid-size companies. https://rayarceneaux.org
+- Raystone Automations, Nashville: AI office assistant and Workflow automation. Serves: small business. https://raystoneautomations.com
+- Strategic Technology Partners, Nashville: Data Architecture & Engineering and dbt Health Check. https://strattech.consulting
+
+## Sacramento (8 consultants, updated 2026-12-15)
+Page: https://aiconsultants.withmagic.ai/sacramento/
+- AI Actualized, Sacramento: Find where AI earns a place and put it to work. Serves: small business. https://youraiactualized.com
+- ARMS Digital Solutions, Sacramento: AI Consulting & Custom Implementation and Talking Websites and AI Lead Automation. Serves: small business. https://armsdigitalsolution.com
+- Capital AI, Sacramento: Guidance & Education and Personal Productivity. https://capitalaicoach.com
+- Sac AI Consultant, Sacramento: AI Opportunity Review and Custom AI chatbots. Serves: small business. https://sacaiconsultant.com
+- Sac AI Consulting, Sacramento: AI Consulting & Setup for Sacramento Businesses & Independents. Serves: small business. https://sacaiconsulting.com
+- Soxoa, Sacramento: AI Readiness Quiz and Live Build Workshop. https://soxoa.com
+- Vanguard AI Group, Sacramento: AI Workshops & Training and Implementation Sprint. Serves: small business. https://vanguardaigroup.com
+- Xenonite, Sacramento: Document and email processing and Quote and bid support. Serves: mid-size companies. https://xenonite.dev
+
+## Seattle (8 consultants, updated 2026-12-15)
+Page: https://aiconsultants.withmagic.ai/seattle/
+- AutomateNexus, Seattle: Speed-to-lead system and Paper-to-paid system. https://automatenexus.com
+- Clairvance, Seattle: Opportunity assessment and Workflow and process redesign. https://clairvance.us
+- Erin Moore, Seattle: Fractional Chief AI Officer and Strategy Intensive. Serves: mid-size companies. https://theerinmoore.com
+- First Rain Works, Seattle: AI Desk and SYSTEM 001. Serves: small business. https://firstrainworks.com
+- NuWav Creative Co, Seattle: Video Production and AI Integration. https://nuwavcreativeco.com
+- Plaster Group, Seattle: AI Business Transformation and AI Governance. Serves: enterprise. https://plastergroup.com
+- Resident Wizard, Seattle: Develop useful agents and workflows and set up, hosted, and maintained. Serves: small business. https://residentwizard.ai
+- Todd Stone Consulting, Seattle: AI Opportunity Audit and Implementation Sprint. Serves: small business. https://toddstoneconsulting.com
+
+## Orlando (8 consultants, updated 2026-12-15)
+Page: https://aiconsultants.withmagic.ai/orlando/
+- Biz4Group LLC, Orlando: AI Product Development Services and Agentic AI Development. Serves: enterprise. https://biz4group.com
+- CW Digital Marketing, Orlando: Digital Strategy and Google Ads. https://cwdigitalmarketing.agency
+- Deploy AI Workers, Orlando: AI Receptionist and After-hours answering service. Serves: small business. https://deployaiworkers.com
+- Dzyn Studios, Orlando: Marketing Services and Website Development. https://dzyn-studios.com
+- Grata Intelligence, Orlando: AI sales and marketing automation and business intelligence and analytics. https://grataintelligence.com
+- Rovio AI, Orlando: AI Consulting and AI Automations. Serves: mid-size companies. https://rovioai.com
+- The Orlando AI Guys, Orlando: 1-on-1 coaching and Hands-on workshops. Serves: small business. https://orlandoaiguys.com
+- Zack Shields, Orlando: AI agents and Workflow automation. https://zack-shields.com
+
+## Charlotte (7 consultants, updated 2026-12-15)
+Page: https://aiconsultants.withmagic.ai/charlotte/
+- 3MC Automation, Charlotte: Workflow automation and AI implementation. https://3mcautomation.com
+- AI to ROI Solutions, Charlotte: Business Discovery and AI Business Growth Sprint. Serves: small business. https://aitoroisolutions.com
+- Ascend Systems, Charlotte: AI Audit and AI Implementation. https://ascendsystems.ai
+- Chicot's Consulting Group, Charlotte: Business Strategy and Operations Consulting. https://chicotsconsulting.com
+- Shaun Gehring, Charlotte: AI strategy and Bespoke AI tools and automations. https://shaungehring.com
+- Total Control Consulting, Charlotte: AI Verdict and AI Team Enablement. Serves: small business. https://totalcontrolconsulting.com
+- Vara Partners, Charlotte: AI Chatbots & Customer Service and Document Processing. https://varapartners.ai
+
+## Knoxville (7 consultants, updated 2026-12-15)
+Page: https://aiconsultants.withmagic.ai/knoxville/
+- Acrion.ai, Knoxville: Communication Automation and Workflow & Operations Automation. https://acrion.ai
+- AIMM Alliance, Knoxville: AI Education And Training and AI Lunch & Learn. https://aimmalliance.com
+- Applied AI Solutions, Knoxville: AI consulting and Custom AI agents. Serves: small business. https://appliedai.solutions
+- Automated Ops, Knoxville: AI Automation Consulting. https://automatedops.ai
+- IntegrateAI, Knoxville: AI & business automation and Custom software development. https://integrateai.it
+- Knox AI Consulting, Knoxville: Websites and customer follow-ups. Serves: small business. https://knoxaiconsulting.com
+- Time Back Intelligence, Knoxville: Growth Engine and Company Brain. Serves: small business. https://timebackintelligence.com
+
+## Raleigh (7 consultants, updated 2026-12-15)
+Page: https://aiconsultants.withmagic.ai/raleigh/
+- Advance Wake, Raleigh: Workflow automation and tech-stack integration. https://advancewake.com
+- Cardinal Automation Partners, Raleigh: Document intake & parsing and Custom AI development. https://cardinal-automation.com
+- Hale & Oak, Raleigh: Assess and Build. https://haleandoak.com
+- JS Panther, Raleigh: Custom Software Development and AI Development. https://jspanther.com
+- LevelNine IT, Raleigh: AI Readiness Assessment and Claude, Copilot & ChatGPT Setup. Serves: small business. https://levelnineit.com
+- Raleigh AI Solutions, Raleigh: Cloud Infrastructure Setup and AI Integration & Automation. Serves: small business. https://raleighai.solutions
+- Simply Insilico, Raleigh: AI Consulting and automating repetitive tasks. Serves: small business. https://simplyinsilico.com
+
+## Charleston (7 consultants, updated 2026-12-15)
+Page: https://aiconsultants.withmagic.ai/charleston/
+- ADVYON, Charleston: Managed IT Services and Managed Cybersecurity Services. https://advyon.com
+- AI Strategy Advisory, Charleston: Discovery Sprint and Full Framework & Rollout. https://charleston-ai.com
+- Charleston AI, Charleston: Fix and Improve. https://ai-chs.com
+- Holy Automation, Charleston: AI agents and Custom applications. https://holyautomation.com
+- Lowcountry AI Solutions, Charleston: Practical workflow automation and Custom AI software. https://lowcountryaisolutions.com
+- Pulse Change Management, Charleston: AI Audit and AI Change Management Plans. https://pulsechangemanagement.com
+- Sailient Solutions, Charleston: Lead-generating websites and SEO, GEO & AEO. https://sailientsolutions.com
+
+## Wichita (7 consultants, updated 2026-12-15)
+Page: https://aiconsultants.withmagic.ai/wichita/
+- Ai-dapt Academy, Wichita: AI & Agent Training and AI & Agent Coaching & Implementation. Serves: small business. https://ai-daptacademy.com
+- Axis AI Group, Wichita: Websites & SEO Optimization and Custom Sales & Business Tools. Serves: small business. https://axisaigroup.com
+- CYA Help Me, Wichita: Ask Anything session and AI Readiness Audit. Serves: small business. https://cyacompanies.com
+- KS Automate, Wichita: Missed-call text-back and 24/7 AI phone receptionist. Serves: small business. https://ksautomate.com
+- RBS IT, Wichita: Managed IT and Endpoint Management. https://rbsit.com
+- Systematic AI, Wichita: CRM & AI Automation and Staffing. Serves: small business. https://systematic-ai.com
+- UV&S Technology, Wichita: Managed IT and IT Support & Helpdesk. https://uvstechnology.com
+
+## Portland (7 consultants, updated 2026-12-15)
+Page: https://aiconsultants.withmagic.ai/portland/
+- AI Consulting Portland, Portland: Free assessment and Build & connect. Serves: small business. https://aiconsultingportland.com
+- AI4Portland, Portland: AI Foundations and AI for Operations. https://ai4portland.com
+- Business Insight Studio, Portland: Data analysis and workflow automation and Leadership consulting. Serves: small business. https://businessinsight.studio
+- Centerlogic, Portland: AI & automation consulting. https://centerlogic.ai
+- Headwaters Automation, Portland: AI Automation and Automation Consulting. https://headwatersautomation.com
+- kariops, Portland: Scoping Engagement and Internal Admin. Serves: small business. https://kariops.com
+- Pacific AI Tech, Portland: Inbox triage and Invoice follow-up. Serves: small business. https://pacificaitech.com

@@ -2,8 +2,13 @@
 
 Live site: **https://aiconsultants.withmagic.ai**
 
-A free directory of AI consultants in Los Angeles, Orange County, San Diego, San Francisco, New York,
-Chicago, Dallas, Austin, Miami and Philadelphia. Built and run by [Raj Lakhani](https://github.com/coding-island-js).
+A free directory of 272 hand-checked AI consultants in 25 US cities. Built and run by [Raj Lakhani](https://ai.withmagic.ai/).
+
+**The 2026 study:** [What AI consultants charge in 2026: 731 websites, 100 cities](https://aiconsultants.withmagic.ai/study/ai-consultant-prices-2026/). The middle paid assessment is about $1,000, the middle first project about $2,500, and only about 3 in 10 consultants post a price.
+
+**Cities:** [Atlanta](https://aiconsultants.withmagic.ai/atlanta/) · [Austin](https://aiconsultants.withmagic.ai/austin/) · [Charleston](https://aiconsultants.withmagic.ai/charleston/) · [Charlotte](https://aiconsultants.withmagic.ai/charlotte/) · [Chicago](https://aiconsultants.withmagic.ai/chicago/) · [Dallas-Fort Worth](https://aiconsultants.withmagic.ai/dallas/) · [Denver](https://aiconsultants.withmagic.ai/denver/) · [Houston](https://aiconsultants.withmagic.ai/houston/) · [Kansas City](https://aiconsultants.withmagic.ai/kansas-city/) · [Knoxville](https://aiconsultants.withmagic.ai/knoxville/) · [Los Angeles](https://aiconsultants.withmagic.ai/los-angeles/) · [Miami](https://aiconsultants.withmagic.ai/miami/) · [Nashville](https://aiconsultants.withmagic.ai/nashville/) · [New York](https://aiconsultants.withmagic.ai/new-york/) · [Orange County](https://aiconsultants.withmagic.ai/orange-county/) · [Orlando](https://aiconsultants.withmagic.ai/orlando/) · [Philadelphia](https://aiconsultants.withmagic.ai/philadelphia/) · [Portland](https://aiconsultants.withmagic.ai/portland/) · [Raleigh](https://aiconsultants.withmagic.ai/raleigh/) · [Sacramento](https://aiconsultants.withmagic.ai/sacramento/) · [San Diego](https://aiconsultants.withmagic.ai/san-diego/) · [San Francisco Bay Area](https://aiconsultants.withmagic.ai/san-francisco/) · [Seattle](https://aiconsultants.withmagic.ai/seattle/) · [Tampa](https://aiconsultants.withmagic.ai/tampa/) · [Wichita](https://aiconsultants.withmagic.ai/wichita/)
+
+**Guides:** [What AI consultants charge](https://aiconsultants.withmagic.ai/guides/ai-consultant-prices/) · [Questions to ask before you hire one](https://aiconsultants.withmagic.ai/guides/questions-to-ask/) · [Blog](https://aiconsultants.withmagic.ai/blog/)
 
 **How listings are checked:** every consultant's own website is visited by hand before it's added, and
 checked again automatically every week (`weekly_check.py`) — if a site goes down or stops mentioning AI

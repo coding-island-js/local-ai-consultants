@@ -13,7 +13,7 @@ PUB = ROOT / "public"
 SITE = "https://aiconsultants.withmagic.ai"
 ORDER = [("los-angeles", "Los Angeles"), ("orange-county", "Orange County"), ("san-diego", "San Diego"), ("san-francisco", "San Francisco"),
          ("new-york", "New York"), ("chicago", "Chicago"), ("dallas", "Dallas"), ("austin", "Austin"), ("miami", "Miami"), ("philadelphia", "Philadelphia")]
-MIN_LISTINGS = 8
+MIN_LISTINGS = 5  # Raj 12/15 plan: publish a city page at 5+ hand-checked local consultants
 data = json.loads((ROOT / "data/listings.json").read_text(encoding="utf-8"))
 for _c in data["cities"]:
     _c["listings"] = [l for l in _c["listings"] if not l.get("hidden")]  # weekly_check.py hides dead sites
@@ -58,7 +58,7 @@ def head(title, desc, path, ld, og="/og.png"):
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#FBF8F5">
+<meta name="theme-color" content="#FFFFFF">
 <meta property="og:type" content="website">
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
@@ -92,6 +92,27 @@ FOOT = """<p class="guide-link"><a href="/guides/ai-consultant-prices/">What do 
 
 
 EXAMPLES = ["Plumber, missed calls", "Law firm, documents", "Restaurant, online orders"]
+
+
+def _free_first():
+    """Domains whose own site offers a free first step (db400 research, verbatim-quote checked). Positive label only."""
+    out = set()
+    for f in (ROOT / "db400" / "records").glob("*.json"):
+        try:
+            r = json.loads(f.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        if r.get("is_ai_consultant") and r.get("free_first_step"):
+            out.add(f.stem)
+    return out
+
+
+FREE_FIRST = _free_first()
+STUDY = json.loads((ROOT / "db400" / "study_numbers.json").read_text(encoding="utf-8"))
+
+
+def dom(url):
+    return urlsplit(url).netloc.lower().removeprefix("www.")
 
 
 def lid(slug, business):
@@ -151,6 +172,7 @@ def city_page(c):
             town = f'{e(x["city"])} · ' if x.get("city") else ""
             pills = "".join(['<span class="pill pill-ok">&#10003; Confirmed</span>' if x["verified"] else "",
                              f'<span class="pill pill-price">{e(short_price(x["price"]))}</span>' if x.get("price") else "",
+                             '<span class="pill pill-free">Free first call</span>' if dom(x["url"]) in FREE_FIRST else "",
                              '<span class="pill pill-p">Case study</span>' if x.get("proof") else ""])
             pricetag = ""
             more = "".join([
@@ -226,10 +248,13 @@ def home(cities):
                f"{total} local AI consultants across {len(live)} {'city' if len(live) == 1 else 'cities'}, each checked against their own website.",
                "/", ld)
     out += f"""<header>
-<h1>Find a local AI consultant</h1>
-<p class="meta">{total} listed · Updated <time datetime="{latest}">{nice_date(latest)}</time></p>
-<p class="hook">Need help setting up AI for your business? These are hand-checked lists of people who do it, in {len(live)} cities. <span>Pick your city.</span></p>
+<p class="kicker">Free &middot; independent &middot; checked by hand</p>
+<h1>Find a local AI consultant, checked by hand.</h1>
+<p class="meta">{total} listed in {len(live)} cities · Updated <time datetime="{latest}">{nice_date(latest)}</time></p>
+<p class="hook">Real AI consultants, checked against their own websites, in {len(live)} cities. Nobody pays to be listed.</p>
 </header>{ask_box()}{all_json}
+<div class="kpi"><div><b>{STUDY["consultants"]}</b><span>studied for our price study</span></div><div><b>100</b><span>US cities</span></div><div><b>${STUDY["assessment_price"]["median"]:,.0f}</b><span>typical paid assessment</span></div></div>
+<a class="studylink" href="/study/ai-consultant-prices-2026/">What do AI consultants charge? <span>See the 2026 study &#8594;</span></a>
 <h2 class="sec">Pick your city</h2>
 <ul class="list cities">{rows}
 </ul>{nxt_html}
@@ -461,3 +486,6 @@ simple_page("/how-its-built/", "How this directory is built", "The Cloudflare st
 </ul>
 <h2>Built by</h2>
 <p>Built by Raj Lakhani. More of my work: <a href="https://codingraj.withmagic.ai/?utm_source=aiconsultants.withmagic.ai&amp;utm_medium=how-its-built" target="_blank" rel="noopener">codingraj.withmagic.ai&nbsp;&#8599;</a></p>""")
+
+import study  # study page from db400/study_numbers.json
+study.render(head, FOOT, PUB, SITE)

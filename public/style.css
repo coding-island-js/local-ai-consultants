@@ -247,3 +247,27 @@ details.vf{border:1px solid #C9A47E;background:#fff}
 /* phones: search fits in one short block so the list shows on the first screen (Raj 10/20) */
 @media(max-width:639px){.ask-hint,.ask-eg{display:none}.ask-form{margin-top:12px}.ask+.chips{margin-top:4px}p.ask{display:none}
 .chips:not(.open) .chip:nth-child(3):not(.more){display:none}.ask-status:empty{min-height:0;margin:0}}
+
+/* ===== Look A redesign (Raj OK 12/15): white + navy data look, no cream, no serif ===== */
+:root{--bg:#FFFFFF;--ink:#0F1B2D;--mut:#4B5563;--acc:#1D4E89;--rule:#E2E8F0}
+body{background:#fff;color:var(--ink)}
+.w{max-width:680px}
+h1,h1 *{font-family:Inter,system-ui,sans-serif!important;font-weight:800;text-transform:none!important;letter-spacing:-.02em}
+h1{font-size:clamp(30px,7.6vw,42px);line-height:1.08;margin:8px 0 8px}
+.kicker{margin:10px 0 0;font:600 12px/1.3 ui-monospace,Consolas,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
+.hook{color:var(--mut)}
+.sec{border-bottom:1px solid var(--rule);color:var(--ink);font-size:13px}
+.list.cities li,.list>li{background:#fff}
+.list.cities .row{border:1px solid var(--rule);border-radius:12px;padding:12px 14px;margin:8px 0}
+.kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:16px 0 10px}
+.kpi div{border:1px solid var(--rule);border-radius:12px;padding:10px}
+.kpi b{display:block;font:700 22px/1.15 ui-monospace,Consolas,monospace;color:var(--acc)}
+.kpi span{font-size:12px;color:var(--mut)}
+.studylink{display:block;background:var(--acc);color:#fff;border-radius:14px;padding:14px 16px;margin:6px 0 18px;font-weight:700;text-decoration:none}
+.studylink span{display:block;font-weight:400;opacity:.88}
+.pill{border-radius:999px!important}
+.pill-free{background:#EEF3FA;color:var(--acc);font-weight:600}
+.pill-price,.pill-p,.pill-ok{background:#EEF3FA!important;color:var(--acc)!important;border-color:transparent!important}
+.ask-btn,.chip.on{background:var(--acc)!important;border-color:var(--acc)!important;color:#fff!important}
+.list>li details,.list>li>details>summary,.list li .row{border-color:var(--rule)!important}
+.chip{border-color:var(--rule)!important;background:#fff}
