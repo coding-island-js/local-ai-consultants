@@ -1,0 +1,6 @@
+{
+  "mcpServers": {
+    "ai-agent-cost-checker": { "url": "https://aiconsultants.withmagic.ai/mcp" },
+    "ai-payback-finder": { "url": "https://aiconsultants.withmagic.ai/payback/mcp" }
+  }
+}
